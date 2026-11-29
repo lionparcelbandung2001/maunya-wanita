@@ -1,5 +1,33 @@
 const artikelData = [
 {
+    judul: "10 Pemain Drama China Pria Terpopuler: Profil, Drama dan Penghargaan| CewekPedia",
+    deskripsi: "Kenali 10 pemain drama China pria populer ",
+    tanggal: "28 november 2026",
+    gambar: "images/pemain-drama-china-pria.jpeg",
+    link: "pemain-drama-china-pria-terpopuler.html"
+  },
+    {
+    judul: "12 Pemain Drama China Wanita Populer: Nama, Drama & Penghargaan| CewekPedia",
+    deskripsi: "Kenali 12 pemain drama China wanita populer",
+    tanggal: "28 november 2026",
+    gambar: "images/pemain-drama-china-wanita.jpeg",
+    link: "pemain-drama-china-wanita-populer.html"
+  },
+    {
+    judul: "12 Pemain Drama Korea Wanita Terkenal, Profil, Drama & Penghargaan | CewekPedia",
+    deskripsi: "Kenali 12 pemain drama Korea wanita terkenal",
+    tanggal: "28 november 2026",
+    gambar: "images/pemain-drama-korea-wanita.jpeg",
+    link: "pemain-drama-korea-wanita.html"
+  },
+    {
+    judul: "Kumpulan Pemain Drama Korea Pria Terpopuler: Nama Aktor, Drama & Penghargaan | CewekPedia",
+    deskripsi: "Daftar pemain drama Korea pria populer ",
+    tanggal: "28 november 2026",
+    gambar: "images/pemain-drama-korea-pria.jpeg",
+    link: "pemain-drama-korea-pria-terpopuler.html"
+  },
+    {
     judul: "Gaji CPNS 2026 + Tunjangan Per Golongan: Segini Yang Kamu Terima Setelah Dapat NIP | CewekPedia",
     deskripsi: "Gaji CPNS 2026 berapa? Cek tabel gaji pokok CPNS 2026 per golongan I, II, III, IV!",
     tanggal: "28 november 2026",
