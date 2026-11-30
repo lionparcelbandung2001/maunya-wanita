@@ -1,5 +1,47 @@
 const artikelData = [
 {
+    judul: "Formasi CPNS 2026 untuk Lulusan Hukum| CewekPedia",
+    deskripsi: "Formasi CPNS 2026 untuk lulusan Hukum lengkap",
+    tanggal: "30 november 2026",
+    gambar: "images/formasi-cpns-2026-untuk-lulusan-hukum.jpeg",
+    link: "formasi-cpns-2026-untuk-lulusan-hukum.html"
+  },
+    {
+    judul: "Formasi CPNS 2026 untuk Lulusan Teknik: Sipil, Informatika, Elektro, Mesin, Industri, Pertambangan, Arsitektur, Lingkungan, Perminyakan & Geologi| CewekPedia",
+    deskripsi: "Formasi CPNS 2026 untuk lulusan Teknik per jurusan lengkap!",
+    tanggal: "30 november 2026",
+    gambar: "images/formasi-cpns-2026-untuk-lulusan-teknik.jpeg",
+    link: "formasi-cpns-2026-untuk-lulusan-teknik.html"
+  },
+    {
+    judul: "Formasi CPNS 2026 untuk Lulusan Akuntansi| CewekPedia",
+    deskripsi: "Formasi CPNS 2026 untuk lulusan Akuntansi lengkap",
+    tanggal: "30 november 2026",
+    gambar: "images/formasi-cpns-2026-untuk-lulusan-akuntansi.jpeg",
+    link: "formasi-cpns-2026-untuk-lulusan-akuntansi.html"
+  },
+    {
+    judul: "Formasi CPNS 2026 untuk Lulusan Pendidikan: Dosen 26.614, Guru SNT 1.154, Guru SMA Unggul Garuda, PGSD, Pendidikan Matematika & Bahasa Inggris| CewekPedia",
+    deskripsi: "Formasi CPNS 2026 untuk lulusan Pendidikan lengkap",
+    tanggal: "30 november 2026",
+    gambar: "images/formasi-cpns-2026-untuk-lulusan-pendidikan.jpeg",
+    link: "formasi-cpns-2026-untuk-lulusan-pendidikan.html"
+  },
+    {
+    judul: "Formasi CPNS 2026 untuk Lulusan Psikologi: Psikolog Klinis, Asesor SDM, Konselor SDM, Dosen & Pembimbing Kemasyarakatan | CewekPedia",
+    deskripsi: "Formasi CPNS 2026 untuk lulusan Psikologi lengkap! Psikolog Klinis Kejaksaan 15 formasi, Polri, BPK Asesor SDM, BGN Analis SDM, BPKP Konselor SDM, Kemenimipas Pembimbing Kemasyarakatan. Cek syarat S1 Psikologi vs Profesi Psikolog Klinis, STR, IPK, gaji & cara cek SSCASN.",
+    tanggal: "30 november 2026",
+    gambar: "images/formasi-cpns-2026-untuk-lulusan-psikologi.jpeg",
+    link: "formasi-cpns-2026-untuk-lulusan-psikologi.html"
+  },
+    {
+    judul: "Formasi CPNS untuk Lulusan S1 2026 Per Prodi: Kedokteran, Hukum, Akuntansi, Pendidikan, Teknik & Lainnya| CewekPedia",
+    deskripsi: "Formasi CPNS untuk lulusan S1 2026 per prodi lengkap! S1 Kedokteran, Keperawatan, Hukum, Akuntansi, Pendidikan, Teknik, Ekonomi, Psikologi, Komunikasi. Cek jabatan, instansi & cara cek di SSCASN",
+    tanggal: "30 november 2026",
+    gambar: "images/formasi-cpns-untuk-lulusan-s1.jpeg",
+    link: "formasi-cpns-untuk-lulusan-s1.html"
+  },
+    {
     judul: "10 Pemain Drama China Pria Terpopuler: Profil, Drama dan Penghargaan| CewekPedia",
     deskripsi: "Kenali 10 pemain drama China pria populer ",
     tanggal: "29 november 2026",
