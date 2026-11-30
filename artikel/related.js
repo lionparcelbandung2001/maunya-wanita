@@ -14,7 +14,7 @@ document.addEventListener("DOMContentLoaded", function () {
     .pop()
     .toLowerCase();
 
-  // 3. Validasi dan amankan data artikel
+  // 3. Escape HTML untuk keamanan
   function escapeHTML(value) {
     return String(value ?? "").replace(/[&<>"']/g, function (char) {
       return {
@@ -27,6 +27,7 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   }
 
+  // 4. Validasi artikel
   const artikelValid = artikelData.filter(function (item) {
     return (
       item &&
@@ -42,10 +43,177 @@ document.addEventListener("DOMContentLoaded", function () {
     return namaFile !== currentFileName;
   });
 
-  // Tidak ada artikel lain yang bisa dituju
   if (artikelLain.length === 0) return;
 
-  // 4. Acak urutan artikel
+  // 5. Sistem pengelompokan topik / keyword
+  const topikKeywords = {
+    cpns: [
+      "cpns", "skd", "twk", "tiu", "tkp",
+      "asn", "pns", "seleksi casn", "formasi",
+      "tes cpns", "ujian cpns", "kisi kisi cpns",
+      "latihan soal cpns", "pegawai negeri"
+    ],
+
+    dramaKorea: [
+      "drama korea", "drakor", "korean drama",
+      "aktor korea", "aktris korea", "kpop",
+      "k pop", "idol korea", "oppа", "oppa",
+      "korea selatan", "film korea", "serial korea"
+    ],
+
+    kecantikan: [
+      "skincare", "skin care", "kecantikan",
+      "makeup", "make up", "jerawat", "wajah",
+      "kulit", "beauty", "sunscreen", "serum",
+      "masker wajah", "perawatan wajah", "lipstik",
+      "rambut", "haircare", "hair care"
+    ],
+
+    percintaan: [
+      "cinta", "percintaan", "pacar", "pasangan",
+      "gebetan", "mantan", "romantis", "relationship",
+      "hubungan", "pernikahan", "suami", "istri",
+      "dating", "putus cinta", "patah hati",
+      "love", "perasaan", "menikah"
+    ],
+
+    karier: [
+      "karier", "career", "pekerjaan", "lowongan",
+      "kerja", "kantor", "interview", "wawancara",
+      "cv", "resume", "gaji", "profesi",
+      "karyawan", "bisnis", "usaha", "freelance"
+    ],
+
+    pendidikan: [
+      "pendidikan", "kuliah", "mahasiswa", "sekolah",
+      "beasiswa", "universitas", "belajar",
+      "study", "akademik", "skripsi", "tugas"
+    ],
+
+    kesehatan: [
+      "kesehatan", "health", "menstruasi", "haid",
+      "menstrual", "kehamilan", "hamil", "pregnancy",
+      "melahirkan", "persalinan", "reproduksi",
+      "nutrisi", "vitamin", "diet", "tidur",
+      "mental", "stres", "stress", "olahraga",
+      "kram", "payudara", "pms"
+    ],
+
+    pertemanan: [
+      "teman", "pertemanan", "sahabat", "friendship",
+      "bestie", "circle", "social", "sosial",
+      "chat", "curhat", "komunikasi", "toxic",
+      "kesepian", "conflict", "konflik"
+    ],
+
+    fashion: [
+      "fashion", "outfit", "pakaian", "baju",
+      "dress", "style", "gaya", "hijab",
+      "sepatu", "tas", "aksesoris", "accessories"
+    ],
+
+    hiburan: [
+      "hiburan", "entertainment", "film", "movie",
+      "musik", "music", "lagu", "artis",
+      "selebriti", "viral", "trending", "reality show"
+    ],
+
+    parenting: [
+      "parenting", "anak", "bayi", "balita",
+      "ibu", "motherhood", "mom", "keluarga",
+      "mengasuh", "pengasuhan", "tumbuh kembang"
+    ],
+
+    kuliner: [
+      "resep", "masakan", "makanan", "kuliner",
+      "memasak", "cook", "cooking", "kue",
+      "dessert", "minuman", "diet makanan"
+    ]
+  };
+
+  // 6. Normalisasi judul untuk pencocokan
+  function normalisasi(text) {
+    return String(text || "")
+      .toLowerCase()
+      .replace(/[-_]/g, " ")
+      .replace(/[^\w\s]/g, " ")
+      .replace(/\s+/g, " ")
+      .trim();
+  }
+
+  // 7. Deteksi kelompok topik artikel
+  function deteksiTopik(judul) {
+    const text = normalisasi(judul);
+    const topikDitemukan = [];
+
+    Object.keys(topikKeywords).forEach(function (topik) {
+      const cocok = topikKeywords[topik].some(function (keyword) {
+        const kata = normalisasi(keyword);
+        return text.includes(kata);
+      });
+
+      if (cocok) {
+        topikDitemukan.push(topik);
+      }
+    });
+
+    return topikDitemukan;
+  }
+
+  // 8. Cari artikel yang sedang dibaca
+  const artikelSaatIni = artikelValid.find(function (item) {
+    return item.link.split("/").pop().toLowerCase() === currentFileName;
+  });
+
+  const judulSaatIni = artikelSaatIni
+    ? artikelSaatIni.judul
+    : document.title;
+
+  const topikSaatIni = deteksiTopik(judulSaatIni);
+
+  // 9. Skor relevansi berdasarkan kelompok topik
+  function skorRelevansi(item) {
+    const topikArtikel = deteksiTopik(item.judul);
+
+    let skor = 0;
+
+    topikSaatIni.forEach(function (topik) {
+      if (topikArtikel.includes(topik)) {
+        skor += 10;
+      }
+    });
+
+    // Tambahan skor dari kata-kata yang sama dalam judul
+    const stopWords = [
+      "yang", "dan", "untuk", "dari", "cara", "tips",
+      "ini", "itu", "di", "ke", "the", "a", "an",
+      "how", "with", "of", "in", "on", "to", "is",
+      "apa", "mengapa", "kenapa", "bagi", "anda",
+      "kamu", "wanita", "perempuan", "cewek", "girl"
+    ];
+
+    const kataSaatIni = normalisasi(judulSaatIni)
+      .split(" ")
+      .filter(function (kata) {
+        return kata.length > 2 && !stopWords.includes(kata);
+      });
+
+    const kataArtikel = normalisasi(item.judul)
+      .split(" ")
+      .filter(function (kata) {
+        return kata.length > 2 && !stopWords.includes(kata);
+      });
+
+    kataSaatIni.forEach(function (kata) {
+      if (kataArtikel.includes(kata)) {
+        skor += 2;
+      }
+    });
+
+    return skor;
+  }
+
+  // 10. Pengacakan artikel
   function acakArtikel(daftar) {
     const hasil = [...daftar];
 
@@ -57,15 +225,105 @@ document.addEventListener("DOMContentLoaded", function () {
     return hasil;
   }
 
-  // Pilih dua artikel acak yang berbeda jika tersedia
-  const pilihanPanah = acakArtikel(artikelLain);
-  const artikelKiri = pilihanPanah[0];
-  const artikelKanan =
-    pilihanPanah.length > 1
-      ? pilihanPanah[1]
-      : pilihanPanah[0];
+  // 11. Pisahkan artikel relevan dan artikel eksplorasi
+  const artikelDenganSkor = artikelLain.map(function (item) {
+    return {
+      item: item,
+      skor: skorRelevansi(item)
+    };
+  });
 
-  // 5. Buat navigasi panah
+  const artikelRelevan = artikelDenganSkor
+    .filter(function (item) {
+      return item.skor > 0;
+    })
+    .sort(function (a, b) {
+      return b.skor - a.skor;
+    });
+
+  const artikelEksplorasi = artikelDenganSkor.filter(function (item) {
+    return item.skor === 0;
+  });
+
+  // Acak artikel yang relevan dengan skor tertinggi
+  let kumpulanRelevan = [];
+
+  if (artikelRelevan.length > 0) {
+    const skorTertinggi = artikelRelevan[0].skor;
+
+    // Artikel dengan skor tertinggi dan skor dekat
+    const kandidatRelevan = artikelRelevan.filter(function (item) {
+      return item.skor >= skorTertinggi - 2;
+    });
+
+    kumpulanRelevan = acakArtikel(
+      kandidatRelevan.map(function (item) {
+        return item.item;
+      })
+    );
+  }
+
+  // Ambil maksimal 2 artikel relevan
+  const pilihanRelevan = kumpulanRelevan.slice(0, 2);
+
+  // Isi slot relevan yang kurang dengan artikel lain
+  if (pilihanRelevan.length < 2) {
+    const sisaArtikel = acakArtikel(
+      artikelLain.filter(function (item) {
+        return !pilihanRelevan.includes(item);
+      })
+    );
+
+    while (
+      pilihanRelevan.length < 2 &&
+      sisaArtikel.length > 0
+    ) {
+      pilihanRelevan.push(sisaArtikel.shift());
+    }
+  }
+
+  // Ambil 1 artikel eksplorasi dari topik berbeda
+  let pilihanEksplorasi = [];
+
+  const kandidatEksplorasi = acakArtikel(
+    artikelEksplorasi.map(function (item) {
+      return item.item;
+    })
+  );
+
+  if (kandidatEksplorasi.length > 0) {
+    pilihanEksplorasi.push(kandidatEksplorasi[0]);
+  } else {
+    // Fallback jika semua artikel ternyata relevan
+    const sisa = acakArtikel(
+      artikelLain.filter(function (item) {
+        !pilihanRelevan.includes(item);
+      })
+    );
+
+    if (sisa.length > 0) {
+      pilihanEksplorasi.push(sisa[0]);
+    }
+  }
+
+  // Gabungkan: 2 relevan + 1 eksplorasi
+  const rekomendasi = [
+    ...pilihanRelevan,
+    ...pilihanEksplorasi
+  ].slice(0, 3);
+
+  if (rekomendasi.length === 0) return;
+
+  // 12. Artikel panah navigasi
+  const artikelKiri =
+    pilihanRelevan[0] || rekomendasi[0];
+
+  const artikelKanan =
+    pilihanEksplorasi[0] ||
+    rekomendasi[1] ||
+    rekomendasi[0];
+
+  // 13. Buat navigasi panah
   if (!document.getElementById("artikel-panah-navigasi")) {
     const navigasi = document.createElement("nav");
     navigasi.id = "artikel-panah-navigasi";
@@ -74,27 +332,26 @@ document.addEventListener("DOMContentLoaded", function () {
     navigasi.innerHTML = `
       <a class="panah-artikel panah-kiri"
          href="${escapeHTML(artikelKiri.link)}"
-         aria-label="Baca artikel acak lainnya: ${escapeHTML(artikelKiri.judul)}">
+         aria-label="Baca artikel terkait: ${escapeHTML(artikelKiri.judul)}">
         <span class="panah-simbol" aria-hidden="true">←</span>
         <span class="panah-info">
-          <span class="panah-label">BACA ARTIKEL</span>
+          <span class="panah-label">ARTIKEL TERKAIT</span>
           <span class="panah-judul">${escapeHTML(artikelKiri.judul)}</span>
         </span>
       </a>
 
       <a class="panah-artikel panah-kanan"
          href="${escapeHTML(artikelKanan.link)}"
-         aria-label="Baca artikel acak lainnya: ${escapeHTML(artikelKanan.judul)}">
+         aria-label="Jelajahi artikel lainnya: ${escapeHTML(artikelKanan.judul)}">
         <span class="panah-info">
-          <span class="panah-label">ARTIKEL LAINNYA</span>
+          <span class="panah-label">JELAJAHI LAINNYA</span>
           <span class="panah-judul">${escapeHTML(artikelKanan.judul)}</span>
         </span>
         <span class="panah-simbol" aria-hidden="true">→</span>
       </a>
     `;
 
-    // 6. Desain navigasi panah di bagian atas layar
-    // Tetap mengikuti pembaca saat scroll
+    // 14. Desain navigasi panah
     if (!document.getElementById("artikel-panah-style")) {
       const style = document.createElement("style");
       style.id = "artikel-panah-style";
@@ -236,7 +493,6 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
     // Tambahkan navigasi ke halaman
-    // Posisi visual tetap di atas layar saat scroll
     const topBar =
       document.querySelector(".site-header") ||
       document.querySelector(".topbar") ||
@@ -264,9 +520,7 @@ document.addEventListener("DOMContentLoaded", function () {
     }
   }
 
-  // 7. Rekomendasi maksimal 3 artikel acak
-  const rekomendasi = acakArtikel(artikelLain).slice(0, 3);
-
+  // 15. Rekomendasi 2 relevan + 1 eksplorasi
   const relatedBox = document.createElement("section");
   relatedBox.className = "artikel-terkait-wrapper";
 
@@ -277,15 +531,19 @@ document.addEventListener("DOMContentLoaded", function () {
       </h3>
 
       <p class="artikel-terkait-desc">
-        Temukan bacaan menarik lainnya di CewekPedia.
+        Bacaan yang relevan dan artikel menarik lainnya di CewekPedia.
       </p>
 
       <div class="artikel-terkait-list">
-        ${rekomendasi.map(function (item) {
+        ${rekomendasi.map(function (item, index) {
+          const label = index < 2
+            ? "♡"
+            : "✦";
+
           return `
             <a class="artikel-terkait-item"
                href="${escapeHTML(item.link)}">
-              <span class="artikel-terkait-icon">♡</span>
+              <span class="artikel-terkait-icon">${label}</span>
               <span class="artikel-terkait-text">
                 ${escapeHTML(item.judul)}
               </span>
@@ -301,7 +559,7 @@ document.addEventListener("DOMContentLoaded", function () {
     </div>
   `;
 
-  // 8. Pertahankan desain rekomendasi artikel
+  // 16. Desain kotak artikel terkait
   if (!document.getElementById("related-style")) {
     const style = document.createElement("style");
     style.id = "related-style";
@@ -411,7 +669,7 @@ document.addEventListener("DOMContentLoaded", function () {
     document.head.appendChild(style);
   }
 
-  // 9. Masukkan rekomendasi setelah isi artikel
+  // 17. Masukkan rekomendasi setelah isi artikel
   const target =
     document.querySelector("article") ||
     document.querySelector("main") ||
