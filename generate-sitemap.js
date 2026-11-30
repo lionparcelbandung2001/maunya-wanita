@@ -16,7 +16,13 @@ const ALLOWED_ROOT_PAGES = new Set([
 ]);
 
 // Hanya bagian artikel yang dipindai secara otomatis.
+// Skema CewekPedia:
+// - artikel/       -> Indonesia
+// - en/cdrama/ , en/kdrama/ , en/movies/ -> Inggris
+// - ar/artikel/    -> Arab
 const ARTICLE_DIR = "artikel";
+const EN_DIR = "en";
+const AR_DIR = "ar";
 
 // File artikel yang bukan halaman publik.
 const EXCLUDED_FILES = new Set([
@@ -138,6 +144,38 @@ function escapeXml(value) {
     .replace(/>/g, "&gt;");
 }
 
+// Mencari kunci artikel yang sama di 3 bahasa.
+// Contoh kunci yang sama:
+// - artikel/cdrama/xxx.html
+// - en/cdrama/xxx.html
+// - ar/artikel/cdrama/xxx.html
+// Kuncinya sama-sama: cdrama/xxx.html
+function getKeyAndLang(url) {
+  let pathPart = url.replace(BASE_URL + "/", "");
+  let lang = "id";
+
+  if (pathPart.startsWith("en/artikel/")) {
+    lang = "en";
+    pathPart = pathPart.slice("en/artikel/".length);
+  } else if (pathPart.startsWith("ar/artikel/")) {
+    lang = "ar";
+    pathPart = pathPart.slice("ar/artikel/".length);
+  } else if (pathPart.startsWith("en/")) {
+    lang = "en";
+    pathPart = pathPart.slice("en/".length);
+  } else if (pathPart.startsWith("ar/")) {
+    lang = "ar";
+    pathPart = pathPart.slice("ar/".length);
+  } else if (pathPart.startsWith("artikel/")) {
+    lang = "id";
+    pathPart = pathPart.slice("artikel/".length);
+  } else {
+    return null;
+  }
+
+  return { key: pathPart, lang };
+}
+
 // Mengambil halaman root yang diizinkan.
 const rootFiles = [];
 
@@ -150,13 +188,22 @@ for (const fileName of ALLOWED_ROOT_PAGES) {
 }
 
 // Mengambil artikel secara otomatis.
+// Indonesia + Inggris + Arab.
 const articlePath = path.join(ROOT_DIR, ARTICLE_DIR);
 const articleFiles = findHtmlFiles(articlePath);
+
+const enPath = path.join(ROOT_DIR, EN_DIR);
+const enFiles = findHtmlFiles(enPath);
+
+const arPath = path.join(ROOT_DIR, AR_DIR);
+const arFiles = findHtmlFiles(arPath);
 
 // Gabungkan file yang boleh diproses.
 const candidateFiles = [
   ...rootFiles,
-  ...articleFiles
+  ...articleFiles,
+  ...enFiles,
+  ...arFiles
 ];
 
 const urls = [];
@@ -190,13 +237,54 @@ const uniqueUrls = Array.from(
   new Map(urls.map(item => [item.url, item])).values()
 ).sort((a, b) => a.url.localeCompare(b.url));
 
+const urlSet = new Set(uniqueUrls.map(item => item.url));
+
 // Membuat XML sitemap.
 let sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n';
-sitemap += '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n';
+sitemap += '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n';
 
 for (const item of uniqueUrls) {
   sitemap += "  <url>\n";
   sitemap += `    <loc>${escapeXml(item.url)}</loc>\n`;
+
+  // Hreflang hanya kalau versi bahasa lain beneran ada.
+  const info = getKeyAndLang(item.url);
+
+  if (info) {
+    const candidates = [
+      { url: `${BASE_URL}/artikel/${info.key}`, lang: "id" },
+      { url: `${BASE_URL}/en/${info.key}`, lang: "en" },
+      { url: `${BASE_URL}/ar/artikel/${info.key}`, lang: "ar" },
+      { url: `${BASE_URL}/en/artikel/${info.key}`, lang: "en" },
+      { url: `${BASE_URL}/ar/${info.key}`, lang: "ar" }
+    ];
+
+    const allLangs = [{ url: item.url, lang: info.lang }];
+    const seenLang = new Set([info.lang]);
+
+    for (const c of candidates) {
+      if (c.url === item.url) {
+        continue;
+      }
+      if (!urlSet.has(c.url)) {
+        continue;
+      }
+      if (seenLang.has(c.lang)) {
+        continue;
+      }
+      seenLang.add(c.lang);
+      allLangs.push(c);
+    }
+
+    for (const alt of allLangs) {
+      sitemap += `    <xhtml:link rel="alternate" hreflang="${alt.lang}" href="${escapeXml(alt.url)}" />\n`;
+    }
+
+    const idVersion = allLangs.find(a => a.lang === "id");
+    if (idVersion) {
+      sitemap += `    <xhtml:link rel="alternate" hreflang="x-default" href="${escapeXml(idVersion.url)}" />\n`;
+    }
+  }
 
   if (item.lastModified) {
     sitemap += `    <lastmod>${escapeXml(item.lastModified)}</lastmod>\n`;
