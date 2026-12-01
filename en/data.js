@@ -1,5 +1,75 @@
 const artikelData = [
  {
+    judul: "Best Korean Drama November 2026: 10 Best New K-Dramas You Must Watch This Month | CewekPedia| CewekPedia",
+    deskripsi: "Looking for the best Korean drama November 2026? this for you ",
+    tanggal: "December 01, 2026",
+    gambar: "/en/images/best-korean-drama-november-2026.jpeg",
+    link: "/en/kdrama/best-korean-drama-november-2026.html"
+  },
+ {
+    judul: "Best Chinese Dramas of November 2026: 10 Trending C-Dramas | CewekPedia",
+    deskripsi: "Discover the best Chinese dramas of November 2026 ",
+    tanggal: "December 01, 2026",
+    gambar: "/en/images/best-chinese-dramas-november-2026.jpeg",
+    link: "/en/cdrama/best-chinese-dramas-november-2026.html"
+  },
+ {
+    judul: "Best Chinese Romance Dramas of All Time: 17 C-Dramas to Fall in Love With | CewekPedia",
+    deskripsi: "girls, this is Best Chinese Romance Dramas of All Time: 17 C-Dramas to Fall in Love With,..must watch with your husband ",
+    tanggal: "December 01, 2026",
+    gambar: "/en/images/best-chinese-romance-dramas.jpeg",
+    link: "/en/cdrama/best-chinese-romance-dramas-of-all-time.html"
+  },
+ {
+    judul: "Best Chinese Sad Drama of All Time: 10 Saddest Chinese Dramas That Will Make You Cry | CewekPedia",
+    deskripsi: "Best Chinese Sad Drama of All Time: 10 Saddest Chinese Dramas That Will Make You Cry,must watching with your fiance ",
+    tanggal: "December 01, 2026",
+    gambar: "/en/images/best-chinese-sad-drama-of-all-time.jpeg",
+    link: "/en/cdrama/best-chinese-sad-drama-of-all-time.html"
+  },
+ {
+    judul: "Best Chinese Time Travel Dramas of All Time | CewekPedia",
+    deskripsi: "girls,Best Chinese Time Travel Dramas of All Time for you ",
+    tanggal: "December 01, 2026",
+    gambar: "/en/images/best-chinese-time-travel-dramas.jpeg",
+    link: "/en/cdrama/best-chinese-time-travel-dramas-of-all-time.html"
+  },
+ {
+    judul: "Best Chinese Thriller Drama of All Time: 10 Best Chinese Crime, Suspense & Mystery Dramas You Must Watch | CewekPedia",
+    deskripsi: "hii girls, this is Best Chinese Thriller Drama of All Time: 10 Best Chinese Crime, Suspense & Mystery Dramas You Must Watch",
+    tanggal: "December 01, 2026",
+    gambar: "/en/images/best-chinese-thriller-drama-of-all-time.jpeg",
+    link: "/en/cdrama/best-chinese-thriller-drama-of-all-time.html"
+  },
+ {
+    judul: "Best Chinese Comedy Dramas of All Time: 15 Funny C-Dramas to Watch| CewekPedia",
+    deskripsi: "Best Chinese funiest Dramas of All Time: 15 Funny C-Dramas to Watch ",
+    tanggal: "December 01, 2026",
+    gambar: "/en/images/best-chinese-comedy-dramas-of-all-time.jpeg",
+    link: "/en/cdrama/best-chinese-comedy-dramas-of-all-time.html"
+  },
+ {
+    judul: "Best Chinese Science Fiction Drama of All Time: 10 Best Chinese Sci-Fi Dramas You Must Watch| CewekPedia",
+    deskripsi: "Best Chinese Science Fiction Drama of All Time: 10 Best Chinese Sci-Fi Dramas You Must Watch",
+    tanggal: "December 01, 2026",
+    gambar: "/en/images/best-chinese-science-fiction-drama-of-all-time.jpeg",
+    link: "/en/cdrama/best-chinese-science-fiction-drama-of-all-time.html"
+  },
+ {
+    judul: "Best Chinese Royal Drama of All Time: 10 Best Chinese Historical & Palace Dramas You Must Watch| CewekPedia",
+    deskripsi: "Looking for the best Chinese royal drama of all time?",
+    tanggal: "December 01, 2026",
+    gambar: "/en/images/best-chinese-royal-drama-of-all-time.jpeg",
+    link: "/en/cdrama/best-chinese-royal-drama-of-all-time.html"
+  },
+ {
+    judul: "Best Chinese Action Dramas of All Time: 20 Epic C-Dramas | CewekPedia",
+    deskripsi: "Discover the best Chinese action dramas of all time",
+    tanggal: "December 01, 2026",
+    gambar: "/en/images/best-chinese-action-dramas-of-all-time.jpeg",
+    link: "/en/cdrama/best-chinese-action-dramas-of-all-time.html"
+  },
+ {
     judul: "Chinese Dramas Airing in December 2026: Titles, Synopsis, Cast &amp; Release Dates | CewekPedia",
     deskripsi: "Explore Chinese dramas scheduled for December 2026 ",
     tanggal: "November 24, 2026",
