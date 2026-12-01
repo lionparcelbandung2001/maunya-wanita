@@ -1,5 +1,12 @@
 const artikelData = [
 {
+    judul: "Formasi CPNS 2026 untuk Lulusan Kesehatan: Kedokteran, Kebidanan, Perawat, Apoteker | CewekPedia",
+    deskripsi: "Formasi CPNS 2026 untuk lulusan kesehatan lengkap",
+    tanggal: "01 desember 2026",
+    gambar: "images/formasi-cpns-2026-untuk-lulusan-kesehatan.jpeg",
+    link: "formasi-cpns-2026-untuk-lulusan-kesehatan.html"
+  },
+    {
     judul: "Formasi CPNS 2026 untuk Lulusan Hukum| CewekPedia",
     deskripsi: "Formasi CPNS 2026 untuk lulusan Hukum lengkap",
     tanggal: "30 november 2026",
