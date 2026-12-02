@@ -1,6 +1,13 @@
 const artikelData = [
 {
-    judul: "15 Film Terbaik yang Akan Tayang di Desember 2026: Jadwal, Pemain & Sinopsis | CewekPedia| CewekPedia",
+    judul: "Penerimaan PPPK 2026: Jadwal, Instansi yang Buka, Syarat Daftar, Cara Daftar di SSCASN| CewekPedia",
+    deskripsi: "Penerimaan PPPK 2026: Jadwal lengkap, daftar instansi yang buka PPPK",
+    tanggal: "02 desember 2026",
+    gambar: "images/penerimaan-pppk-2026.jpeg",
+    link: "penerimaan-pppk-2026.html"
+  },
+    {
+    judul: "15 Film Terbaik yang Akan Tayang di Desember 2026: Jadwal, Pemain & Sinopsis | CewekPedia",
     deskripsi: "Daftar lengkap film terbaik yang akan tayang di Desember 2026 ",
     tanggal: "02 desember 2026",
     gambar: "images/film-terbaik-yang-akan-tayang-di-desember-2026.jpeg",
