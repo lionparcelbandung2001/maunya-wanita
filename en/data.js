@@ -1,4 +1,32 @@
 const artikelData = [
+{
+    judul: "Movies Releasing in December 2026: Release Date, Cast & Synopsis (Complete List) | CewekPedia| CewekPedia",
+    deskripsi: "Complete list of movies releasing in December 2026",
+    tanggal: "December 02, 2026",
+    gambar: "/en/images/movies-releasing-in-december-2026.jpeg",
+    link: "/en/entertainment/movies-releasing-in-december-2026.html"
+  },
+ {
+    judul: "Tantara Korean Drama: Release Date, Cast, Synopsis & Episode Schedule (Netflix 2026)| CewekPedia| CewekPedia",
+    deskripsi: "Tantara Netflix K-drama release date, cast & synopsis. Song Hye-kyo & Gong Yoo",
+    tanggal: "December 02, 2026",
+    gambar: "/en/images/tantara-korean-drama.jpeg",
+    link: "/en/entertainment/tantara-korean-drama-release-date-cast-synopsis.html"
+  },
+ {
+    judul: "12 Korean Romantic Dramas to Watch at Christmas | CewekPedia| CewekPedia",
+    deskripsi: "Best Korean romantic dramas to watch at Christmas",
+    tanggal: "December 02, 2026",
+    gambar: "/en/images/korean-romantic-dramas-to-watch-at-christmas.jpeg",
+    link: "/en/entertainment/korean-romantic-dramas-to-watch-at-christmas.html"
+  },
+ {
+    judul: "12 Chinese Romantic Dramas to Watch at Christmas| CewekPedia| CewekPedia",
+    deskripsi: "Looking for the best Chinese romantic dramas to watch at Christmas?",
+    tanggal: "December 02, 2026",
+    gambar: "/en/images/chinese-romantic-dramas-to-watch-at-christmas.jpeg",
+    link: "/en/entertainment/chinese-romantic-dramas-to-watch-at-christmas.html"
+  },
  {
     judul: "Christmas Makeup Ideas 2026: 15 Festive Looks for Every Holiday Party | CewekPedia| CewekPedia",
     deskripsi: "Discover the best Christmas makeup ideas for 2026",
