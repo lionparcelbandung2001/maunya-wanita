@@ -1,5 +1,12 @@
 const artikelData = [
 {
+    judul: "15 Film Terbaik yang Akan Tayang di Desember 2026: Jadwal, Pemain & Sinopsis | CewekPedia| CewekPedia",
+    deskripsi: "Daftar lengkap film terbaik yang akan tayang di Desember 2026 ",
+    tanggal: "02 desember 2026",
+    gambar: "images/film-terbaik-yang-akan-tayang-di-desember-2026.jpeg",
+    link: "film-terbaik-yang-akan-tayang-di-desember-2026.html"
+  },
+    {
     judul: "Formasi CPNS 2026 untuk Lulusan Kesehatan: Kedokteran, Kebidanan, Perawat, Apoteker | CewekPedia",
     deskripsi: "Formasi CPNS 2026 untuk lulusan kesehatan lengkap",
     tanggal: "01 desember 2026",
