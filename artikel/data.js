@@ -1,5 +1,12 @@
 const artikelData = [
 {
+    judul: "Sekolah Kedinasan yang Lulusannya Jadi PNS/ASN: Daftar Instansi, Syarat dan Cara Masuk | CewekPedia",
+    deskripsi: "Cari sekolah kedinasan yang lulusannya berpeluang menjadi PNS/ASN? yuk simak",
+    tanggal: "02 desember 2026",
+    gambar: "images/sekolah-kedinasan.jpeg",
+    link: "sekolah-kedinasan-lulus-jadi-pns.html"
+  },
+    {
     judul: "Penerimaan PPPK 2026: Jadwal, Instansi yang Buka, Syarat Daftar, Cara Daftar di SSCASN| CewekPedia",
     deskripsi: "Penerimaan PPPK 2026: Jadwal lengkap, daftar instansi yang buka PPPK",
     tanggal: "02 desember 2026",
