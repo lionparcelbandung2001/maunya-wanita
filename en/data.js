@@ -1,5 +1,40 @@
 const artikelData = [
  {
+    judul: "Christmas Makeup Ideas 2026: 15 Festive Looks for Every Holiday Party | CewekPedia| CewekPedia",
+    deskripsi: "Discover the best Christmas makeup ideas for 2026",
+    tanggal: "December 02, 2026",
+    gambar: "/en/images/christmas-makeup-ideas-2026.jpeg",
+    link: "/en/beauty/christmas-makeup-ideas-2026.html"
+  },
+ {
+    judul: "Christmas Gift Ideas 2026: Thoughtful Gifts for Everyone | CewekPedia| CewekPedia",
+    deskripsi: "Explore the best Christmas gift ideas for 2026 ",
+    tanggal: "December 02, 2026",
+    gambar: "/en/images/hristmas-gift-ideas-2026.jpeg",
+    link: "/en/lifestyle/christmas-gift-ideas-2026.html"
+  },
+ {
+    judul: "Best Christmas Songs Playlist: Classic Carols & Holiday Hits| CewekPedia| CewekPedia",
+    deskripsi: "Discover the best Christmas songs playlist for 2026, from timeless holiday classics and romantic Christmas hits to pop, jazz, gospel, family favorites, and party music ",
+    tanggal: "December 02, 2026",
+    gambar: "/en/images/best-christmas-songs-playlist.jpeg",
+    link: "/en/entertainment/best-christmas-songs-playlist.html"
+  },
+ {
+    judul: "Best Christmas Movies to Watch in 2026: Classics, Romance & Family Favorites| CewekPedia| CewekPedia",
+    deskripsi: "Discover the best Christmas movies to watch in 2026",
+    tanggal: "December 02, 2026",
+    gambar: "/en/images/best-christmas-movies-2026.jpeg",
+    link: "/en/entertainment/best-christmas-movies-2026.html"
+  },
+ {
+    judul: "Christmas Outfit Ideas 2026: 25 Cute, Classy & Stylish Looks | CewekPedia| CewekPedia",
+    deskripsi: "Discover 25 Christmas outfit ideas for 2026",
+    tanggal: "December 02, 2026",
+    gambar: "/en/images/christmas-outfit-ideas-2026.jpeg",
+    link: "/en/fashion/christmas-outfit-ideas-2026.html"
+  },
+ {
     judul: "Best Korean Drama November 2026: 10 Best New K-Dramas You Must Watch This Month | CewekPedia| CewekPedia",
     deskripsi: "Looking for the best Korean drama November 2026? this for you ",
     tanggal: "December 01, 2026",
