@@ -10,7 +10,7 @@ const artikelData = [
     judul: "Christmas Gift Ideas 2026: Thoughtful Gifts for Everyone | CewekPedia| CewekPedia",
     deskripsi: "Explore the best Christmas gift ideas for 2026 ",
     tanggal: "December 02, 2026",
-    gambar: "/en/images/hristmas-gift-ideas-2026.jpeg",
+    gambar: "/en/images/christmas-gift-ideas-2026.jpeg",
     link: "/en/lifestyle/christmas-gift-ideas-2026.html"
   },
  {
