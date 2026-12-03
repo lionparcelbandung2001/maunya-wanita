@@ -1,5 +1,61 @@
 var artikelData = [
 {
+    judul: "السيرة الذاتية الكاملة لفرقة بلاك بينك BLACKPINK 2026 | جيسو، جيني، روزي، ليسا | CewekPedia",
+    deskripsi: "السيرة الذاتية الكاملة لفرقة بلاك بينك BLACKPINK 2026 | جيسو، جيني، روزي، ليسا",
+    tanggal: "03 ديسمبر 2026",
+    link: "/ar/artikel/sira-zatiya-blackpink-kamila.html",
+    gambar: "/ar/artikel/images/sira-zatiya-blackpink-kamila.jpeg"
+  },
+    {
+    judul: "أجمل ممثلات الدراما الكورية: الأسماء والبداية وأشهر المسلسلات والجوائز  | CewekPedia",
+    deskripsi: "أجمل ممثلات الدراما الكورية: الأسماء والبداية وأشهر المسلسلات والجوائز ",
+    tanggal: "03 ديسمبر 2026",
+    link: "/ar/artikel/ajmal-mumathilat-aldorama-alkoreya.html",
+    gambar: "/ar/artikel/images/ajmal-mumathilat-aldorama-alkoreya.jpeg"
+  },
+    {
+    judul: "أوسم ممثلي الدراما الكورية 2026 | سيرة ذاتية وأعمال وجوائز  | CewekPedia",
+    deskripsi: "أوسم ممثلي الدراما الكورية 2026 | سيرة ذاتية وأعمال وجوائز ",
+    tanggal: "03 ديسمبر 2026",
+    link: "/ar/artikel/ajmal-mumathilin-korea.html",
+    gambar: "/ar/artikel/images/ajmal-mumathilin-korea.jpeg"
+  },
+    {
+    judul: "أجمل ممثلات الدراما الكورية 2026 | سيرة ذاتية وأعمال وجوائز  | CewekPedia",
+    deskripsi: "أجمل ممثلات الدراما الكورية 2026 | سيرة ذاتية وأعمال وجوائز ",
+    tanggal: "03 ديسمبر 2026",
+    link: "/ar/artikel/ajmal-mumathilat-korea.html",
+    gambar: "/ar/artikel/images/ajmal-mumathilat-korea.jpeg"
+  },
+    {
+    judul: "أفضل المسلسلات الكورية في نوفمبر 2026: القصة والأبطال والتقييمات  | CewekPedia",
+    deskripsi: "أفضل المسلسلات الكورية في نوفمبر 2026: القصة والأبطال والتقييمات ",
+    tanggal: "03 ديسمبر 2026",
+    link: "/ar/artikel/afdal-musalsalat-korea-november-2026.html",
+    gambar: "/ar/artikel/images/afdal-musalsalat-korea-november-2026.jpeg"
+  },
+    {
+    judul: "أفضل مسلسلات الدراما الصينية في نوفمبر 2026: 6 أعمال جديدة مع القصة والأبطال | CewekPedia",
+    deskripsi: "أفضل مسلسلات الدراما الصينية في نوفمبر 2026: 6 أعمال جديدة مع القصة والأبطال",
+    tanggal: "03 ديسمبر 2026",
+    link: "/ar/artikel/afdal-musalsalat-siniya-november-2026.html",
+    gambar: "/ar/artikel/images/afdal-musalsalat-siniya-november-2026.jpeg"
+  },
+    {
+    judul: "أجمل 8 ممثلات صينيات في الدراما الصينية: الأسماء والسيرة الذاتية وأشهر المسلسلات والجوائز  | CewekPedia",
+    deskripsi: "أجمل 8 ممثلات صينيات في الدراما الصينية: الأسماء والسيرة الذاتية وأشهر المسلسلات والجوائز ",
+    tanggal: "03 ديسمبر 2026",
+    link: "/ar/artikel/ajmal-mumathilat-drama-sini.html",
+    gambar: "/ar/artikel/images/ajmal-mumathilat-drama-sini.jpeg"
+  },
+    {
+    judul: "أجمل الممثلين الصينيين في الدراما الصينية: 8 نجوم وسيرتهم الذاتية | CewekPedia",
+    deskripsi: "أجمل الممثلين الصينيين في الدراما الصينية: 8 نجوم وسيرتهم الذاتية",
+    tanggal: "03 ديسمبر 2026",
+    link: "/ar/artikel/handsome-chinese-drama-actors.html",
+    gambar: "/ar/artikel/images/handsome-chinese-drama-actors.jpeg"
+  },
+    {
     judul: "أشهر ممثلات دراما صينية 2026 | أسماء، سيرة ذاتية، أعمال وجوائز | CewekPedia",
     deskripsi: "تعرفي على أشهر ممثلات دراما صينية: تشاو لوسي، باي لو، ديلرابا، يانغ زي، ليو ييفي، يانغ مي، تشاو لي ينغ، إستر يو. أسماء، سيرة ذاتية، عمر، طول، أشهر المسلسلات والجوائز.",
     tanggal: "30 نوفمبر 2026",
