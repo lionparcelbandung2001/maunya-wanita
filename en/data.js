@@ -24,7 +24,7 @@ const artikelData = [
     judul: "Korean & Chinese Dramas on Netflix in November–December 2026: Release Dates, Cast & Stories| CewekPedia",
     deskripsi: "Korean & Chinese Dramas on Netflix in November–December 2026: Release Dates, Cast & Stories",
     tanggal: "December 04, 2026",
-    gambar: "/en/images/netflix-korean-chinese-dramas-november-december-2026.jpeg",
+    gambar: "/en/images/korean-chinese-dramas-november-december-2026.jpeg",
     link: "/en/entertainment/korean-chinese-dramas-netflix-november-december-2026.html"
   },
     {
