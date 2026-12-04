@@ -1,5 +1,19 @@
 var artikelData = [
 {
+    judul: "أفضل ما على نتفليكس في نوفمبر 2026 | أفضل أفلام ومسلسلات Netflix في السعودية ومصر والإمارات| CewekPedia",
+    deskripsi: "أفضل ما على نتفليكس في نوفمبر 2026 | أفضل أفلام ومسلسلات Netflix في السعودية ومصر والإمارات",
+    tanggal: "04 ديسمبر 2026",
+    link: "/ar/artikel/the-best-on-netflix-in-november-2026.html",
+    gambar: "/ar/artikel/images/sthe-best-on-netflix-in-november-2026.jpeg"
+  },
+    {
+    judul: "أفضل ما على شاهد وديزني بلس وبرايم فيديو في نوفمبر 2026 | أفضل مسلسلات غير نتفليكس في السعودية ومصر والإمارات | CewekPedia",
+    deskripsi:"أفضل ما على شاهد وديزني بلس وبرايم فيديو في نوفمبر 2026 | أفضل مسلسلات غير نتفليكس في السعودية ومصر والإمارات",
+    tanggal: "04 ديسمبر 2026",
+    link: "/ar/artikel/the-best-on-shahid-disney-plus-prime-video-november-2026.html",
+    gambar: "/ar/artikel/images/the-best-on-shahid-disney-plus-prime-video-november-2026.jpeg"
+  },
+    {
     judul: "السيرة الذاتية الكاملة لفرقة بلاك بينك BLACKPINK 2026 | جيسو، جيني، روزي، ليسا | CewekPedia",
     deskripsi: "السيرة الذاتية الكاملة لفرقة بلاك بينك BLACKPINK 2026 | جيسو، جيني، روزي، ليسا",
     tanggal: "03 ديسمبر 2026",
