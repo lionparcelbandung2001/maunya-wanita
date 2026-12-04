@@ -1,6 +1,13 @@
 const artikelData = [
 {
-    judul: "Movies Releasing in December 2026: Release Date, Cast & Synopsis (Complete List) | CewekPedia| CewekPedia",
+    judul: "Best Korean Dramas of 2026: Top K-Dramas, Cast, Ratings & Where to Watch| CewekPedia",
+    deskripsi: "Best Korean Dramas of 2026: Top K-Dramas, Cast, Ratings & Where to Watch",
+    tanggal: "December 04, 2026",
+    gambar: "/en/images/best-korean-dramas-2026.jpeg",
+    link: "/en/entertainment/best-korean-dramas-2026.html"
+  },
+    {
+    judul: "Movies Releasing in December 2026: Release Date, Cast & Synopsis (Complete List) | CewekPedia",
     deskripsi: "Complete list of movies releasing in December 2026",
     tanggal: "December 02, 2026",
     gambar: "/en/images/movies-releasing-in-december-2026.jpeg",
