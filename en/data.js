@@ -1,5 +1,47 @@
 const artikelData = [
 {
+    judul: "Best Chinese Dramas of 2026: Top C-Dramas, Cast, Ratings & Where to Watch| CewekPedia",
+    deskripsi: "Best Chinese Dramas of 2026: Top C-Dramas, Cast, Ratings & Where to Watch",
+    tanggal: "December 04, 2026",
+    gambar: "/en/images/best-chinese-dramas-2026.jpeg",
+    link: "/en/entertainment/best-chinese-dramas-2026.html"
+  },
+    {
+    judul: "Best Movies of 2026: Top Films to Watch, Cast, Ratings & Where to Stream | CewekPedia",
+    deskripsi: "Discover the best movies of 2026",
+    tanggal: "December 04, 2026",
+    gambar: "/en/images/best-movies-2026.jpeg",
+    link: "/en/entertainment/best-movies-2026.html"
+  },
+    {
+    judul: "Best Korean & Chinese Dramas November–December 2026: Cast, Story & Where to Watch| CewekPedia",
+    deskripsi: "Best Korean & Chinese Dramas November–December 2026: Cast, Story & Where to Watch",
+    tanggal: "December 04, 2026",
+    gambar: "/en/images/korean-chinese-dramas-november-december-2026.jpeg",
+    link: "/en/entertainment/korean-chinese-dramas-november-december-2026.html"
+  },
+    {
+    judul: "Korean & Chinese Dramas on Netflix in November–December 2026: Release Dates, Cast & Stories| CewekPedia",
+    deskripsi: "Korean & Chinese Dramas on Netflix in November–December 2026: Release Dates, Cast & Stories",
+    tanggal: "December 04, 2026",
+    gambar: "/en/images/netflix-korean-chinese-dramas-november-december-2026.jpeg",
+    link: "/en/entertainment/korean-chinese-dramas-netflix-november-december-2026.html"
+  },
+    {
+    judul: "New on Netflix in January 2027: Movies, Shows, Cast & Release Dates| CewekPedia",
+    deskripsi: "Discover what's coming to Netflix in January 2027",
+    tanggal: "December 04, 2026",
+    gambar: "/en/images/netflix-january-2027.jpeg",
+    link: "/en/entertainment/netflix-january-2027-releases.html"
+  },
+    {
+    judul: "Netflix December 2026 Releases: Upcoming Movies & Shows, Cast and Dates| CewekPedia",
+    deskripsi: "Discover Netflix December 2026 releases",
+    tanggal: "December 04, 2026",
+    gambar: "/en/images/netflix-december-2026.jpeg",
+    link: "/en/entertainment/netflix-december-2026-releases.html"
+  },
+    {
     judul: "Best Netflix Movies and Shows in November 2026: Top Picks, Cast & Reviews| CewekPedia",
     deskripsi: "Best Netflix Movies and Shows in November 2026: Top Picks, Cast & Reviews",
     tanggal: "December 04, 2026",
