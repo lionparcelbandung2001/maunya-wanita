@@ -1,5 +1,12 @@
 const artikelData = [
 {
+    judul: "10 Drama China Terbaik 2024, Rating Tertinggi & Paling Banyak Ditonton| CewekPedia",
+    deskripsi: "10 Drama China Terbaik 2024, Rating Tertinggi & Paling Banyak Ditonton? yuk simak",
+    tanggal: "04 desember 2026",
+    gambar: "images/drama-china-terbaik-2024.html",
+    link: "drama-china-terbaik-2024.html"
+  },
+    {
     judul: "Sekolah Kedinasan yang Lulusannya Jadi PNS/ASN: Daftar Instansi, Syarat dan Cara Masuk | CewekPedia",
     deskripsi: "Cari sekolah kedinasan yang lulusannya berpeluang menjadi PNS/ASN? yuk simak",
     tanggal: "02 desember 2026",
