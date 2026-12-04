@@ -1,9 +1,30 @@
 const artikelData = [
 {
+    judul: "10 Film Bencana Alam Terbaik Sepanjang Masa, Rating Tertinggi & Paling Bikin Deg-degan| CewekPedia",
+    deskripsi: "Kumpulan film bencana alam terbaik sepanjang masa yang wajib ditonton, yuk simak",
+    tanggal: "04 desember 2026",
+    gambar: "images/film-bencana-alam-terbaik.jpeg",
+    link: "film-bencana-alam-terbaik.html"
+  },
+    {
+    judul: "10 Drama China Terbaik 2023, Rating Tertinggi & Paling Banyak Ditonton| CewekPedia",
+    deskripsi: "10 Drama China Terbaik 2023, Rating Tertinggi & Paling Banyak Ditonton? yuk simak",
+    tanggal: "04 desember 2026",
+    gambar: "images/drama-china-terbaik-2023.jpeg",
+    link: "drama-china-terbaik-2023.html"
+  },
+    {
+    judul: "10 Drama Korea Terbaik 2023, Rating Tertinggi  & Paling Banyak Ditonton| CewekPedia",
+    deskripsi: "10 Drama Korea Terbaik 2023, Rating Tertinggi  & Paling Banyak Ditonton? yuk simak",
+    tanggal: "04 desember 2026",
+    gambar: "images/drama-korea-terbaik-2023.jpeg",
+    link: "drama-korea-terbaik-2023.html"
+  },
+    {
     judul: "10 Drama China Terbaik 2024, Rating Tertinggi & Paling Banyak Ditonton| CewekPedia",
     deskripsi: "10 Drama China Terbaik 2024, Rating Tertinggi & Paling Banyak Ditonton? yuk simak",
     tanggal: "04 desember 2026",
-    gambar: "images/drama-china-terbaik-2024.html",
+    gambar: "images/drama-china-terbaik-2024.jpeg",
     link: "drama-china-terbaik-2024.html"
   },
     {
