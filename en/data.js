@@ -1,5 +1,12 @@
 const artikelData = [
 {
+    judul: "Best Netflix Movies and Shows in November 2026: Top Picks, Cast & Reviews| CewekPedia",
+    deskripsi: "Best Netflix Movies and Shows in November 2026: Top Picks, Cast & Reviews",
+    tanggal: "December 04, 2026",
+    gambar: "/en/images/best-netflix-november-2026.jpeg",
+    link: "/en/entertainment/best-netflix-november-2026.html"
+  },
+    {
     judul: "Best Korean Dramas of 2026: Top K-Dramas, Cast, Ratings & Where to Watch| CewekPedia",
     deskripsi: "Best Korean Dramas of 2026: Top K-Dramas, Cast, Ratings & Where to Watch",
     tanggal: "December 04, 2026",
