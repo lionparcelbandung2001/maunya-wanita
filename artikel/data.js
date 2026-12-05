@@ -1,5 +1,12 @@
 const artikelData = [
 {
+    judul: "Goblin Sub Indo: Sinopsis, Ending, OST & Link Nonton| CewekPedia",
+    deskripsi: "Cari Goblin sub Indo? Sinopsis lengkap Goblin Gong Yoo & Kim Go-eun",
+    tanggal: "05 desember 2026",
+    gambar: "images/goblin.jpeg",
+    link: "goblin-sub-indo-sinopsis-link-nonton.html"
+  },
+    {
     judul: "Descendants of the Sun (DOTS) Sub Indo: Sinopsis, Link Nonton| CewekPedia",
     deskripsi: "Cari Descendants of the Sun (DOTS) sub Indo? Sinopsis lengkap, endingnya happy atau sad, OST, fakta Song-Song Couple, drama mirip DOTS, link nonton resmi VIU & Vidio + cara nonton offline legal.",
     tanggal: "05 desember 2026",
