@@ -1,5 +1,54 @@
 var artikelData = [
 {
+    judul: "أفضل أفلام هوليوود على الإطلاق | أفلام هوليوود 2026 الأعلى تقييماً | CewekPedia",
+    deskripsi: "أفضل أفلام هوليوود على الإطلاق | أفلام هوليوود 2026 الأعلى تقييماً ",
+    tanggal: "05 ديسمبر 2026",
+    link: "/ar/artikel/film-hollywood-terbaik-sepanjang-masa.html",
+    gambar: "/ar/artikel/images/film-hollywood-terbaik.jpeg"
+  },
+    {
+    judul: "أفضل مسلسلات صينية 2024 على الإطلاق | دراما صينية 2024 الأعلى تقييماً| CewekPedia",
+    deskripsi: "أفضل مسلسلات صينية 2024 على الإطلاق | دراما صينية 2024 الأعلى تقييماً",
+    tanggal: "05 ديسمبر 2026",
+    link: "/ar/artikel/drama-china-2024-terbaik-sepanjang-masa.html",
+    gambar: "/ar/artikel/images/drama-china-2024-terbaik.jpeg"
+  },
+    {
+    judul: "أفضل مسلسلات كورية 2024 على الإطلاق | دراما كورية 2024 الأعلى تقييماً| CewekPedia",
+    deskripsi: "أفضل مسلسلات كورية 2024 على الإطلاق | دراما كورية 2024 الأعلى تقييماً",
+    tanggal: "05 ديسمبر 2026",
+    link: "/ar/artikel/drama-korea-2024-terbaik-sepanjang-masa.html",
+    gambar: "/ar/artikel/images/drama-korea-2024-terbaik.jpeg"
+  },
+    {
+    judul: "أفضل مسلسلات كورية 2025 على الإطلاق | دراما كورية 2025 الأعلى تقييماً | CewekPedia",
+    deskripsi: "أفضل مسلسلات كورية 2025 على الإطلاق | دراما كورية 2025 الأعلى تقييماً ",
+    tanggal: "05 ديسمبر 2026",
+    link: "/ar/artikel/drama-korea-2025-terbaik-sepanjang-masa.html",
+    gambar: "/ar/artikel/images/drama-korea-2025-terbaik.jpeg"
+  },
+    {
+    judul: "أفضل مسلسلات صينية 2025 على الإطلاق | دراما صينية 2025 الأعلى تقييماً| CewekPedia",
+    deskripsi: "أفضل مسلسلات صينية 2025 على الإطلاق | دراما صينية 2025 الأعلى تقييماً",
+    tanggal: "05 ديسمبر 2026",
+    link: "/ar/artikel/drama-china-2025-terbaik-sepanjang-masa.html",
+    gambar: "/ar/artikel/images/drama-china-2025-terbaik.jpeg"
+  },
+    {
+    judul: "أفضل مسلسلات صينية 2026 على الإطلاق | دراما صينية 2026 الأعلى تقييماً| CewekPedia",
+    deskripsi: "أفضل مسلسلات صينية 2026 على الإطلاق | دراما صينية 2026 الأعلى تقييماً",
+    tanggal: "05 ديسمبر 2026",
+    link: "/ar/artikel/drama-china-2026-terbaik-sepanjang-masa.html",
+    gambar: "/ar/artikel/images/drama-china-2026-terbaik.jpeg"
+  },
+    {
+    judul: "أفضل مسلسلات كورية 2026 على الإطلاق | دراما كورية 2026 الأعلى تقييماً | CewekPedia",
+    deskripsi: "أفضل مسلسلات كورية 2026 على الإطلاق | دراما كورية 2026 الأعلى تقييماً | ",
+    tanggal: "05 ديسمبر 2026",
+    link: "/ar/artikel/drama-korea-2026-terbaik-sepanjang-masa.html",
+    gambar: "/ar/artikel/images/drama-korea-2026-terbaik.jpeg"
+  },
+    {
     judul: "أفضل ما على نتفليكس في نوفمبر 2026 | أفضل أفلام ومسلسلات Netflix في السعودية ومصر والإمارات| CewekPedia",
     deskripsi: "أفضل ما على نتفليكس في نوفمبر 2026 | أفضل أفلام ومسلسلات Netflix في السعودية ومصر والإمارات",
     tanggal: "04 ديسمبر 2026",
