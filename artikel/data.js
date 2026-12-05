@@ -1,5 +1,12 @@
 const artikelData = [
 {
+    judul: "Descendants of the Sun (DOTS) Sub Indo: Sinopsis, Link Nonton| CewekPedia",
+    deskripsi: "Cari Descendants of the Sun (DOTS) sub Indo? Sinopsis lengkap, endingnya happy atau sad, OST, fakta Song-Song Couple, drama mirip DOTS, link nonton resmi VIU & Vidio + cara nonton offline legal.",
+    tanggal: "05 desember 2026",
+    gambar: "images/descendants-of-the-sun-dots.jpeg",
+    link: "descendants-of-the-sun-dots-sub-indo-sinopsis-link-nonton.html"
+  },
+    {
     judul: "10 Film Bencana Alam Terbaik Sepanjang Masa, Rating Tertinggi & Paling Bikin Deg-degan| CewekPedia",
     deskripsi: "Kumpulan film bencana alam terbaik sepanjang masa yang wajib ditonton, yuk simak",
     tanggal: "04 desember 2026",
