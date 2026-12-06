@@ -1,5 +1,47 @@
 const artikelData = [
 {
+    judul: "Good Partner Season 2 Sub Indo: Sinopsis, Jadwal, Kenapa Nam Ji-hyun Tidak Ada, Link Nonton| CewekPedia",
+    deskripsi: "mau nonton Good Partner Season 2 sub Indo? ",
+    tanggal: "06 desember 2026",
+    gambar: "images/good-partner-season-2.jpeg",
+    link: "good-partner-season-2-sub-indo-sinopsis-jadwal-link-nonton.html"
+  },
+    {
+    judul: "Dr X Mafia in White Sub Indo: Sinopsis, Ending, Siapa Doctor X Sebenarnya, Link Nonton| CewekPedia",
+    deskripsi: "mau nonton Dr X Mafia in White sub Indo?",
+    tanggal: "06 desember 2026",
+    gambar: "images/dr-x-mafia-in-white.jpeg",
+    link: "dr-x-mafia-in-white-sub-indo-sinopsis-ending-link-nonton.html"
+  },
+    {
+    judul: "100 Days of Deception Sub Indo: Sinopsis, Ending, Apakah Tae Woong Mati?, Link Nonton| CewekPedia",
+    deskripsi: "mau nonton 100 Days of Deception sub Indo?",
+    tanggal: "06 desember 2026",
+    gambar: "images/100-days-of-deception.jpeg",
+    link: "100-days-of-deception-sub-indo-sinopsis-ending-link-nonton.html"
+  },
+    {
+    judul: "The Perfect Lie (2026) Sub Indo: Sinopsis, Ending, Siapa yang Bunuh Jun Ho, Link Nonton| CewekPedia",
+    deskripsi: "mau nonton The Perfect Lie sub Indo?",
+    tanggal: "06 desember 2026",
+    gambar: "images/the-perfect-lie-2026.jpeg",
+    link: "the-perfect-lie-sub-indo-sinopsis-ending-link-nonton.html"
+  },
+    {
+    judul: "Crash Landing on You (CLOY) Sub Indo: Sinopsis, Link Nonton| CewekPedia",
+    deskripsi: "Cari Crash Landing on You sub Indo?",
+    tanggal: "06 desember 2026",
+    gambar: "images/crash-landing-on-you-cloy.jpeg",
+    link: "crash-landing-on-you-cloy-sub-indo-sinopsis-link-nonton.html"
+  },
+    {
+    judul: "The Myth (2005) Sub Indo: Sinopsis, Link Nonton Resmi & Cara Nonton Offline| CewekPedia",
+    deskripsi: "Cari The Myth sub Indo? cek disini ya",
+    tanggal: "06 desember 2026",
+    gambar: "images/the-myth-2005.jpeg",
+    link: "the-myth-2005-sub-indo-sinopsis-link-nonton.html"
+  },
+    {
     judul: "Goblin Sub Indo: Sinopsis, Ending, OST & Link Nonton| CewekPedia",
     deskripsi: "Cari Goblin sub Indo? Sinopsis lengkap Goblin Gong Yoo & Kim Go-eun",
     tanggal: "05 desember 2026",
