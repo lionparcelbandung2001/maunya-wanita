@@ -1,5 +1,47 @@
 const artikelData = [
 {
+    judul: "Doctor X: Mafia in White English Sub korean drama | CewekPedia",
+    deskripsi: "Doctor X: Mafia in White English Sub: Synopsis, Ending Explained, Cast, Season 2 & Where to Watch / Download Legally",
+    tanggal: "December 07, 2026",
+    gambar: "/en/images/doctor-x-mafia-in-white.jpeg",
+    link: "/en/kdrama/doctor-x-mafia-in-white-english-sub-download-where-to-watch.html"
+  },
+    {
+    judul: "Descendants of the Sun (DOTS) English Sub| CewekPedia",
+    deskripsi: "Descendants of the Sun (DOTS) English Sub: Synopsis, Ending Explained, Cast, Season 2 & Where to Watch / Download Legally",
+    tanggal: "December 07, 2026",
+    gambar: "/en/images/descendants-of-the-sun.jpeg",
+    link: "/en/kdrama/descendants-of-the-sun-english-sub-download-where-to-watch.html"
+  },
+    {
+    judul: "Goblin korean drama English Sub| CewekPedia",
+    deskripsi: "Goblin English Sub: Synopsis, Ending Explained, Cast, Season 2 & Where to Watch / Download Legally",
+    tanggal: "December 07, 2026",
+    gambar: "/en/images/goblin.jpeg",
+    link: "/en/kdrama/goblin-english-sub-download-where-to-watch.html"
+  },
+    {
+    judul: "Crash Landing on You English Sub| CewekPedia",
+    deskripsi: "Crash Landing on You English Sub: Synopsis, Ending Explained, Cast, Season 2 & Where to Watch / Download Legally",
+    tanggal: "December 07, 2026",
+    gambar: "/en/images/crash-landing-on-you.jpeg",
+    link: "/en/kdrama/crash-landing-on-you-english-sub-download-where-to-watch.html"
+  },
+    {
+    judul: "The Myth (2005) English Sub| CewekPedia",
+    deskripsi: "The Myth (2005) English Sub: Synopsis, Ending Explained, Cast, OST & Where to Watch / Download Legally",
+    tanggal: "December 07, 2026",
+    gambar: "/en/images/the-myth-2005.jpeg",
+    link: "/en/movies/the-myth-2005-english-sub-download-where-to-watch.html"
+  },
+    {
+    judul: "The Perfect Lie (2026) English sub: Synopsis, Ending, Who Killed Min Jun-ho, Cast & Where to Watch| CewekPedia",
+    deskripsi: "The Perfect Lie (2026) Explained: Synopsis, Ending, Who Killed Min Jun-ho, Cast & Where to Watch",
+    tanggal: "December 07, 2026",
+    gambar: "/en/images/the-perfect-lie-2026.jpeg",
+    link: "/en/kdrama/the-perfect-lie-2026-synopsis-ending-where-to-watch.html"
+  },
+    {
     judul: "Best Chinese Dramas of 2026: Top C-Dramas, Cast, Ratings & Where to Watch| CewekPedia",
     deskripsi: "Best Chinese Dramas of 2026: Top C-Dramas, Cast, Ratings & Where to Watch",
     tanggal: "December 04, 2026",
