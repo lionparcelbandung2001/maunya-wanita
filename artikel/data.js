@@ -1,5 +1,33 @@
 const artikelData = [
 {
+    judul: "Drama China CEO Menyamar Jadi Miskin, Kurir & Satpam Paling Bikin Baper | CewekPedia",
+    deskripsi: "Drama China CEO menyamar jadi miskin, kurir, satpam & cleaning service paling seru! ",
+    tanggal: "07 desember 2026",
+    gambar: "images/drama-china-ceo-menyamar.jpeg",
+    link: "drama-china-ceo-menyamar.html"
+  },
+    {
+    judul: "10 Drama Korea CEO Menyamar Jadi Karyawan, Penuh Romansa dan Rahasia Identitas| CewekPedia",
+    deskripsi: "Rekomendasi drama Korea CEO menyamar jadi karyawan dengan kisah romantis, komedi, dan rahasia identitas.",
+    tanggal: "07 desember 2026",
+    gambar: "images/drama-korea-ceo-menyamar.jpeg",
+    link: "drama-korea-ceo-menyamar.html"
+  },
+    {
+    judul: "Drama Korea CEO Romantis: 8 Drakor Bos dan Karyawan yang Bikin Baper| CewekPedia",
+    deskripsi: "Rekomendasi drama Korea CEO romantis tentang bos dan karyawan, direktur tampan, sekretaris, hingga kisah cinta di kantor",
+    tanggal: "07 desember 2026",
+    gambar: "images/drama-korea-ceo-romantis.jpeg",
+    link: "drama-korea-ceo-romantis.html"
+  },
+    {
+    judul: "10 Drama China Romantis tentang ceo,Dunia Kerja, Bikin Baper| CewekPedia",
+    deskripsi: "Cari drama China romantis tentang dunia kerja? Ini 10 rekomendasi drama China CEO dan karyawan, bos dan bawahan, serta kisah cinta kantor yang bikin baper. ",
+    tanggal: "07 desember 2026",
+    gambar: "images/drama-china-ceo-romantis.jpeg",
+    link: "drama-china-ceo-romantis.html"
+  },
+    {
     judul: "Good Partner Season 2 Sub Indo: Sinopsis, Jadwal, Kenapa Nam Ji-hyun Tidak Ada, Link Nonton| CewekPedia",
     deskripsi: "mau nonton Good Partner Season 2 sub Indo? ",
     tanggal: "06 desember 2026",
