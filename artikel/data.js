@@ -1,5 +1,54 @@
 const artikelData = [
 {
+    judul: "Pursuit of Jade 2026 Sub Indo | CewekPedia",
+    deskripsi: "Pursuit of Jade 2026 Sub Indo: Sinopsis, Pemain, Ending, OST & Link Nonton ",
+    tanggal: "08 desember 2026",
+    gambar: "images/pursuit-of-jade-2026.jpeg",
+    link: "pursuit-of-jade-2026-sub-indo-sinopsis-link-nonton.html"
+  },
+    {
+    judul: "Light The Dark 2026 Sub Indo | CewekPedia",
+    deskripsi: "Light The Dark 2026 Sub Indo: Sinopsis, Pemain, Ending, OST & Link Nonton",
+    tanggal: "08 desember 2026",
+    gambar: "images/light-the-dark-2026.jpeg",
+    link: "light-the-dark-2026-sub-indo-sinopsis-link-nonton.html"
+  },
+    {
+    judul: "Where The Mask Ends 2026 Sub Indo| CewekPedia",
+    deskripsi: "Where The Mask Ends 2026 Sub Indo: Sinopsis, Pemain, Ending, OST & Link Nonton ",
+    tanggal: "08 desember 2026",
+    gambar: "images/where-the-mask-ends-2026.jpeg",
+    link: "where-the-mask-ends-2026-sub-indo-sinopsis-link-nonton.html"
+  },
+    {
+    judul: "Tigers Sniff The Rose 2026 Sub Indo| CewekPedia",
+    deskripsi: "Tigers Sniff The Rose 2026 Sub Indo: Sinopsis, Pemain, Ending, OST & Link Nonton ",
+    tanggal: "08 desember 2026",
+    gambar: "images/tigers-sniff-the-rose-2026.jpeg",
+    link: "tigers-sniff-the-rose-2026-sub-indo-sinopsis-link-nonton.html"
+  },
+    {
+    judul: "When I Meet The Moon 2026| CewekPedia",
+    deskripsi: "When I Meet The Moon 2026 Sub Indo: Sinopsis, Pemain, Ending, OST & Link Nonton ",
+    tanggal: "08 desember 2026",
+    gambar: "images/when-i-meet-the-moon-2026.jpeg",
+    link: "when-i-meet-the-moon-2026-sub-indo-sinopsis-link-nonton.html"
+  },
+    {
+    judul: "Blossom in Darkness 2026 Sub Indo | CewekPedia",
+    deskripsi: "Blossom in Darkness 2026 Sub Indo: Sinopsis, Pemain, Ending, OST & Link Nonton ",
+    tanggal: "08 desember 2026",
+    gambar: "images/blossom-in-darkness-2026.jpeg",
+    link: "blossom-in-darkness-2026-sub-indo-sinopsis-link-nonton.html"
+  },
+    {
+    judul: "The Melody of Love 2026 Sub Indo | CewekPedia",
+    deskripsi: "The Melody of Love 2026 Sub Indo: Sinopsis, Pemain, Ending, OST & Link Nonton ",
+    tanggal: "08 desember 2026",
+    gambar: "images/the-melody-of-love-2026.jpeg",
+    link: "the-melody-of-love-2026-sub-indo-sinopsis-link-nonton.html"
+  },
+    {
     judul: "Drama China CEO Menyamar Jadi Miskin, Kurir & Satpam Paling Bikin Baper | CewekPedia",
     deskripsi: "Drama China CEO menyamar jadi miskin, kurir, satpam & cleaning service paling seru! ",
     tanggal: "07 desember 2026",
