@@ -1,5 +1,19 @@
 const artikelData = [
 {
+    judul: "Wajah Sudah Dicuci tetapi Masih Kusam? Ini Cara Merawat Kulit agar Lebih Sehat dan Terawat | CewekPedia",
+    deskripsi: "Wajah masih kusam meski rutin mencuci muka? Kenali penyebab kulit kusam",
+    tanggal: "08 desember 2026",
+    gambar: "images/perawatan-wajah-kusam.jpeg",
+    link: "wajah-kusam-meski-sudah-cuci-muka-perawatan-wajah-harian.html"
+  },
+    {
+    judul: "Pertama Kali Haid di Sekolah atau Rumah? Panduan Menghadapinya| CewekPedia",
+    deskripsi: "Pertama kali haid dan bingung harus apa? Pelajari cara menghadapi menstruasi pertama di rumah atau sekolah ",
+    tanggal: "08 desember 2026",
+    gambar: "images/menstruasi-pertama-remaja.jpeg",
+    link: "pertama-kali-haid-di-sekolah-atau-rumah.html"
+  },
+    {
     judul: "Pursuit of Jade 2026 Sub Indo | CewekPedia",
     deskripsi: "Pursuit of Jade 2026 Sub Indo: Sinopsis, Pemain, Ending, OST & Link Nonton ",
     tanggal: "08 desember 2026",
