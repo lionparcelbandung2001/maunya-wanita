@@ -1,5 +1,12 @@
 var artikelData = [
 {
+    judul: "مطاردة اليشم 2026 مترجم عربي: القصة، الأبطال، النهاية، الأغاني ورابط المشاهدة الرسمي | CewekPedia",
+    deskripsi: "مطاردة اليشم 2026 مترجم عربي: القصة، الأبطال، النهاية، الأغاني ورابط المشاهدة الرسمي ",
+    tanggal: "08 ديسمبر 2026",
+    link: "/ar/artikel/pursuit-of-jade-arabic-sub.html",
+    gambar: "/ar/artikel/images/pursuit-of-jade-arabic.jpeg"
+  },
+    {
     judul: "أفضل أفلام هوليوود على الإطلاق | أفلام هوليوود 2026 الأعلى تقييماً | CewekPedia",
     deskripsi: "أفضل أفلام هوليوود على الإطلاق | أفلام هوليوود 2026 الأعلى تقييماً ",
     tanggal: "05 ديسمبر 2026",
