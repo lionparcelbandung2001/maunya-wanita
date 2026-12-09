@@ -3,7 +3,7 @@ const artikelData = [
     judul: "Cara Memilih Parfum yang Wanginya Tahan Lama, Awet Seharian| CewekPedia",
     deskripsi: "Cara Memilih Parfum yang Wanginya Tahan Lama, Awet Seharian",
     tanggal: "09 desember 2026",
-    gambar: "images/cara-memilih-parfum-tahan-lama.html.jpeg",
+    gambar: "images/cara-memilih-parfum-tahan-lama.jpeg",
     link: "cara-memilih-parfum-wangi-tahan-lama.html"
   },
     {
@@ -38,7 +38,7 @@ const artikelData = [
     judul: "Love Beyond the Grave Sub Indo | CewekPedia",
     deskripsi: "Love Beyond the Grave Sub Indo: Sinopsis, Pemain, dan Jadwal Tayang",
     tanggal: "09 desember 2026",
-    gambar: "images/love-beyond-the-grave.jpeg",
+    gambar: "images/love-beyond-the-grave-sub-indo.jpeg",
     link: "love-beyond-the-grave-sub-indo.html"
   },
     {
