@@ -1,5 +1,47 @@
 const artikelData = [
 {
+    judul: "Cara Memilih Parfum yang Wanginya Tahan Lama, Awet Seharian| CewekPedia",
+    deskripsi: "Cara Memilih Parfum yang Wanginya Tahan Lama, Awet Seharian",
+    tanggal: "09 desember 2026",
+    gambar: "images/cara-memilih-parfum-tahan-lama.html.jpeg",
+    link: "cara-memilih-parfum-wangi-tahan-lama.html"
+  },
+    {
+    judul: "Skincare untuk Pemula Budget Rp100 Ribuan: Urutan dan Tips Memilih | CewekPedia",
+    deskripsi: "nyari skincare 100rban yg aman dan bagus,yuk cek",
+    tanggal: "09 desember 2026",
+    gambar: "images/skincare-pemula-budget-100-ribuan.jpeg",
+    link: "skincare-pemula-budget-100-ribuan.html"
+  },
+    {
+    judul: "Genius Girlfriend Sub Indo | CewekPedia",
+    deskripsi: "Genius Girlfriend Sub Indo: Sinopsis, Pemain, 28 Episode dan Link Nonton",
+    tanggal: "09 desember 2026",
+    gambar: "images/genius-girlfriend.jpeg",
+    link: "genius-girlfriend-sub-indo.html"
+  },
+    {
+    judul: "Remnants of Gold & The Awake Sub Indo | CewekPedia",
+    deskripsi: "Remnants of Gold & The Awake Sub Indo: Sinopsis, Pemain dan Link Nonton",
+    tanggal: "09 desember 2026",
+    gambar: "images/remnants-of-gold-the-awake.jpeg",
+    link: "remnants-of-gold-the-awake-sub-indo.html"
+  },
+    {
+    judul: "Nonton Against The Current Sub Indo | CewekPedia",
+    deskripsi: "Nonton Against The Current Sub Indo Full Episode 1-47, Sinopsis, Pemain & Link Streaming Resmi ",
+    tanggal: "09 desember 2026",
+    gambar: "images/against-the-current-sub-indo.jpeg",
+    link: "against-the-current-sub-indo.html"
+  },
+    {
+    judul: "Love Beyond the Grave Sub Indo | CewekPedia",
+    deskripsi: "Love Beyond the Grave Sub Indo: Sinopsis, Pemain, dan Jadwal Tayang",
+    tanggal: "09 desember 2026",
+    gambar: "images/love-beyond-the-grave.jpeg",
+    link: "love-beyond-the-grave-sub-indo.html"
+  },
+    {
     judul: "Wajah Sudah Dicuci tetapi Masih Kusam? Ini Cara Merawat Kulit agar Lebih Sehat dan Terawat | CewekPedia",
     deskripsi: "Wajah masih kusam meski rutin mencuci muka? Kenali penyebab kulit kusam",
     tanggal: "08 desember 2026",
