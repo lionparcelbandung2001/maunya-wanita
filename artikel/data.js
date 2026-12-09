@@ -38,7 +38,7 @@ const artikelData = [
     judul: "Love Beyond the Grave Sub Indo | CewekPedia",
     deskripsi: "Love Beyond the Grave Sub Indo: Sinopsis, Pemain, dan Jadwal Tayang",
     tanggal: "09 desember 2026",
-    gambar: "images/love-beyond-the-grave-sub-indo.jpeg",
+    gambar: "images/love-beyond-the-grave.jpeg",
     link: "love-beyond-the-grave-sub-indo.html"
   },
     {
