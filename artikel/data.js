@@ -1,5 +1,12 @@
 const artikelData = [
 {
+    judul: "kebiasaan yg membuat payudara kendur| CewekPedia",
+    deskripsi: "7 kebiasaan yg membuat payudara kendur",
+    tanggal: "10 desember 2026",
+    gambar: "images/cara-merawat-payudara.jpeg",
+    link: "cara-merawat-payudara-agar-tetap-sehat.html"
+  },
+    {
     judul: "Cara Memilih Parfum yang Wanginya Tahan Lama, Awet Seharian| CewekPedia",
     deskripsi: "Cara Memilih Parfum yang Wanginya Tahan Lama, Awet Seharian",
     tanggal: "09 desember 2026",
