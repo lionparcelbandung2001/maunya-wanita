@@ -1,5 +1,12 @@
 const artikelData = [
 {
+    judul: "the substitute sub indo| CewekPedia",
+    deskripsi: "the substitute sub indo,sinopsis dan link nonton",
+    tanggal: "11 desember 2026",
+    gambar: "images/.jpeg",
+    link: "the-substitute-sub-indo.html"
+  },
+    {
     judul: "sword of silent sub indo| CewekPedia",
     deskripsi: "sword of silent sub indo,sinopsis dan link nonton",
     tanggal: "11 desember 2026",
