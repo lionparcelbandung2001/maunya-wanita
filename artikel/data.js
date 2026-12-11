@@ -1,5 +1,12 @@
 const artikelData = [
 {
+    judul: "sword of silent sub indo| CewekPedia",
+    deskripsi: "sword of silent sub indo,sinopsis dan link nonton",
+    tanggal: "11 desember 2026",
+    gambar: "images/.jpeg",
+    link: "sword-and-silence-sub-indo.html"
+  },
+    {
     judul: "kebiasaan yg membuat payudara kendur| CewekPedia",
     deskripsi: "7 kebiasaan yg membuat payudara kendur",
     tanggal: "10 desember 2026",
