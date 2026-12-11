@@ -1,5 +1,12 @@
 const artikelData = [
 {
+    judul: "crash 2 sub indo| CewekPedia",
+    deskripsi: "drama korea crash 2/crash season 2 sub indo,sinopsis dan link nonton",
+    tanggal: "11 desember 2026",
+    gambar: "images/.jpeg",
+    link: "crash-season-2-sub-indo.html"
+  },
+    {
     judul: "the substitute sub indo| CewekPedia",
     deskripsi: "the substitute sub indo,sinopsis dan link nonton",
     tanggal: "11 desember 2026",
