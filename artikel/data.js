@@ -1,5 +1,12 @@
 const artikelData = [
 {
+    judul: "kumpulan drama china ceo romantis terbaik sepanjang masa| CewekPedia",
+    deskripsi: "mau tau drama china ceo romantis terbaik??cek disini ya",
+    tanggal: "12 desember 2026",
+    gambar: "images/.jpeg",
+    link: "drama-china-ceo-terbaik-sepanjang-masa.html"
+  },
+    {
     judul: "signal 2 sub indo| CewekPedia",
     deskripsi: "drama korea signal 2/signal season 2 sub indo,sinopsis dan link nonton",
     tanggal: "11 desember 2026",
