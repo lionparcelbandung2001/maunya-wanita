@@ -3,28 +3,28 @@ const artikelData = [
     judul: "kumpulan drama  korea seputar hukum,jaksa dan pengacara terbaik sepanjang masa| CewekPedia",
     deskripsi: "mau tau drama atau film  korea tema hukum,jaksa dan pengacara terbaik??cek disini ya",
     tanggal: "13 desember 2026",
-    gambar: "artikel/images/hukum.jpg",
+    gambar: "images/Hukum.jpg",
     link: "drama-korea-jaksa-pengacara-terbaik.html"
   },
     {
     judul: "kumpulan drama dan film korea peperangan terbaik sepanjang masa| CewekPedia",
     deskripsi: "mau tau drama atau film  korea peperangan terbaik??cek disini ya",
     tanggal: "13 desember 2026",
-    gambar: "artikel/images/perang.jpg",
+    gambar: "images/Perang.jpg",
     link: "drama-film-korea-perang-jenderal-terbaik-sepanjang-masa.html"
   },
     {
     judul: "kumpulan drama korea ceo romantis terbaik sepanjang masa| CewekPedia",
     deskripsi: "mau tau drama korea ceo romantis terbaik??cek disini ya",
     tanggal: "13 desember 2026",
-    gambar: "artikel/images/ceo.jpg",
+    gambar: "images/Ceo.jpg",
     link: "drama-korea-ceo-romantis-terbaik-sepanjang-masa.html"
   },
     {
     judul: "kumpulan drama china ceo romantis terbaik sepanjang masa| CewekPedia",
     deskripsi: "mau tau drama china ceo romantis terbaik??cek disini ya",
     tanggal: "12 desember 2026",
-    gambar: "artikel/images/.jpeg",
+    gambar: "images/.jpeg",
     link: "drama-china-ceo-terbaik-sepanjang-masa.html"
   },
     {
