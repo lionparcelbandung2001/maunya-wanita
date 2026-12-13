@@ -1,5 +1,12 @@
 const artikelData = [
 {
+    judul: "10 drama pemenang baeksang yang wajib di tontom| CewekPedia",
+    deskripsi: "cari drama korea terbaik??cek disini ya,pemenang baeksang yang wajib kamu tonton ta girls",
+    tanggal: "13 desember 2026",
+    gambar: "images/best-drama-baeksang.jpeg",
+    link: "best-drama-baeksang.html"
+  },
+    {
     judul: "kumpulan drama  korea seputar hukum,jaksa dan pengacara terbaik sepanjang masa| CewekPedia",
     deskripsi: "mau tau drama atau film  korea tema hukum,jaksa dan pengacara terbaik??cek disini ya",
     tanggal: "13 desember 2026",
