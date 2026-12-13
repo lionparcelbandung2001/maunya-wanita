@@ -1,5 +1,12 @@
 const artikelData = [
 {
+    judul: "kumpulan drama dan film korea peperangan terbaik sepanjang masa| CewekPedia",
+    deskripsi: "mau tau drama atau film  korea peperangan terbaik??cek disini ya",
+    tanggal: "13 desember 2026",
+    gambar: "images/.jpeg",
+    link: "drama-film-korea-perang-jenderal-terbaik-sepanjang-masa.htmll"
+  },
+    {
     judul: "kumpulan drama korea ceo romantis terbaik sepanjang masa| CewekPedia",
     deskripsi: "mau tau drama korea ceo romantis terbaik??cek disini ya",
     tanggal: "13 desember 2026",
