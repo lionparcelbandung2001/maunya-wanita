@@ -1,5 +1,12 @@
 const artikelData = [
 {
+    judul: "kumpulan drama korea ceo romantis terbaik sepanjang masa| CewekPedia",
+    deskripsi: "mau tau drama korea ceo romantis terbaik??cek disini ya",
+    tanggal: "13 desember 2026",
+    gambar: "images/.jpeg",
+    link: "drama-korea-ceo-romantis-terbaik-sepanjang-masa.html"
+  },
+    {
     judul: "kumpulan drama china ceo romantis terbaik sepanjang masa| CewekPedia",
     deskripsi: "mau tau drama china ceo romantis terbaik??cek disini ya",
     tanggal: "12 desember 2026",
