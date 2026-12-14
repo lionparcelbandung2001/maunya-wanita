@@ -1,6 +1,13 @@
 const artikelData = [
 {
-    judul: "10 drama pemenang baeksang yang wajib di tontom| CewekPedia",
+    judul: "apa yang harus di lakukan saat haid pertama kali?| CewekPedia",
+    deskripsi: "hiii girls,sedang haid pertama kali?cek disino ya apa yang harus kamu lakuin",
+    tanggal: "15 desember 2026",
+    gambar: "images/apa-yang-harus-dilakukan-saat-haid-pertama-kali.jpeg",
+    link: "apa-yang-harus-dilakukan-saat-haid-pertama-kali.html"
+  },
+    {
+    judul: "10 drama pemenang baeksang yang wajib di tonton| CewekPedia",
     deskripsi: "cari drama korea terbaik??cek disini ya,pemenang baeksang yang wajib kamu tonton ta girls",
     tanggal: "13 desember 2026",
     gambar: "images/best-drama-baeksang.jpeg",
