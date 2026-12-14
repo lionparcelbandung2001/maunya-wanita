@@ -1,7 +1,14 @@
 const artikelData = [
 {
+    judul: "baru masuk kuliah?cari beasiswa sarjana?| CewekPedia",
+    deskripsi: "hii girls,lg kuliah bingung biayanya?cek ya lembaga yang ngeluarin beasiswa",
+    tanggal: "15 desember 2026",
+    gambar: "images/cara-dan-lembaga-yang-bisa-memberikan-beasiswa-untuk-sarjana.jpeg",
+    link: "cara-dan-lembaga-yang-bisa-memberikan-beasiswa-untuk-sarjana.html"
+  },
+    {
     judul: "apa yang harus di lakukan saat haid pertama kali?| CewekPedia",
-    deskripsi: "hiii girls,sedang haid pertama kali?cek disino ya apa yang harus kamu lakuin",
+    deskripsi: "hiii girls,sedang haid pertama kali?cek disini ya apa yang harus kamu lakuin",
     tanggal: "15 desember 2026",
     gambar: "images/apa-yang-harus-dilakukan-saat-haid-pertama-kali.jpeg",
     link: "apa-yang-harus-dilakukan-saat-haid-pertama-kali.html"
