@@ -1,7 +1,14 @@
 const artikelData = [
 {
+    judul: "romantic ceo korean drama must be watch | CewekPedia",
+    deskripsi: "korean drama about ceo,must watching this",
+    tanggal: "December 14, 2026",
+    gambar: "/en/images/romantic-korean-dramas-about-ceos.jpeg",
+    link: "/en/kdrama/romantic-korean-dramas-about-ceos.html"
+  },
+    {
     judul: "baeksang drama winner must be watch | CewekPedia",
-    deskripsi: "korean drama baeksang award winner,must watching thjs",
+    deskripsi: "korean drama baeksang award winner,must watching this",
     tanggal: "December 14, 2026",
     gambar: "/en/images/baeksang-korean-dramas-2015-2026.jpeg",
     link: "/en/kdrama/baeksang-award-winning-korean-dramas-2015-2026.html"
