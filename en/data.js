@@ -1,5 +1,12 @@
 const artikelData = [
 {
+    judul: "baeksang drama winner must be watch | CewekPedia",
+    deskripsi: "korean drama baeksang award winner,must watching thjs",
+    tanggal: "December 14, 2026",
+    gambar: "/en/images/baeksang-korean-dramas-2015-2026.jpeg",
+    link: "/en/kdrama/baeksang-award-winning-korean-dramas-2015-2026.html"
+  },
+    {
     judul: "Doctor X: Mafia in White English Sub korean drama | CewekPedia",
     deskripsi: "Doctor X: Mafia in White English Sub: Synopsis, Ending Explained, Cast, Season 2 & Where to Watch / Download Legally",
     tanggal: "December 07, 2026",
