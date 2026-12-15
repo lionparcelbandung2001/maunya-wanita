@@ -1,5 +1,11 @@
 const artikelData = [
 {
+  judul: "Cinta Masa SMA: Kisah Cinta Pertama yang Lucu, Kocak, dan Bikin Nostalgia",
+  deskripsi: "Cerita cinta masa SMA yang lucu dan seru tentang dua remaja yang saling menyukai, tetapi selalu salah tingkah, salah paham, dan mengalami kejadian kocak. Kisah cinta pertama yang bikin nostalgia!",
+  tanggal: "16 desember 2026",
+  link: "cinta-masa-sma-musuh-sebangku-jadi-gebetan.htmll"
+},
+    {
     judul: "apa yang harus dilakukan jika suami/istri selingkuh?| CewekPedia",
     deskripsi: "hii girls,jika pasanganmu selingkuh,pilih bertahan/cerai?",
     tanggal: "16 desember 2026",
