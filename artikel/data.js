@@ -1,5 +1,12 @@
 const artikelData = [
 {
+    judul: "apa yang harus dilakukan jika suami/istri selingkuh?| CewekPedia",
+    deskripsi: "hii girls,jika pasanganmu selingkuh,pilih bertahan/cerai?",
+    tanggal: "16 desember 2026",
+    gambar: "images/pilih-bertahan-atau-bercerai-saat-pasangan-selingkuh.jpeg",
+    link: "pilih-bertahan-atau-bercerai-saat-pasangan-selingkuh.html"
+  },
+    {
     judul: "apa yang harus dipersiapkan saat sekolah dinas?| CewekPedia",
     deskripsi: "hii girls,mau daftar sekolah dinas?cek disini ya ,apa yg harus kamu siapkan",
     tanggal: "15 desember 2026",
