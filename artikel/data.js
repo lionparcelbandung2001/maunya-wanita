@@ -1,5 +1,12 @@
 const artikelData = [
 {
+    judul: "apa yang harus dipersiapkan saat sekolah dinas?| CewekPedia",
+    deskripsi: "hii girls,mau daftar sekolah dinas?cek disini ya ,apa yg harus kamu siapkan",
+    tanggal: "15 desember 2026",
+    gambar: "images/apa-yang-perlu-dipersiapan-jika-ingin-masuk-sekolah-dinas.jpeg",
+    link: "apa-yang-perlu-dipersiapan-jika-ingin-masuk-sekolah-dinas.html"
+  },
+    {
     judul: "baru masuk kuliah?cari beasiswa sarjana?| CewekPedia",
     deskripsi: "hii girls,lg kuliah bingung biayanya?cek ya lembaga yang ngeluarin beasiswa",
     tanggal: "15 desember 2026",
