@@ -1,5 +1,12 @@
 const artikelData = [
 {
+    judul: "yunchu's vengeance sub indo| CewekPedia",
+    deskripsi: "drama china yunchu's vengeance sub indo,sinopsis dan link nonton",
+    tanggal: "17 desember 2026",
+    gambar: "images/yunchus-vengeance-sub-indo.jpeg",
+    link: "yunchus-vengeance-sub-indo.html"
+  },
+    {
     judul: "what a boss wants sub indo| CewekPedia",
     deskripsi: "drama korea what a boss wants sub indo,sinopsis dan link nonton",
     tanggal: "17 desember 2026",
