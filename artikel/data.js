@@ -1,5 +1,12 @@
 const artikelData = [
 {
+    judul: "what a boss wants sub indo| CewekPedia",
+    deskripsi: "drama korea what a boss wants sub indo,sinopsis dan link nonton",
+    tanggal: "17 desember 2026",
+    gambar: "images/what-a-boss-wants-sub-indo.jpeg",
+    link: "what-a-boss-wants-sub-indo.html"
+  },
+  {
   judul: "Cinta Masa SMA: musuh sebangku jadi pacarku",
   deskripsi: "Cerita cinta masa SMA yang lucu dan seru tentang dua remaja yang saling menyukai, tetapi selalu salah tingkah, salah paham, dan mengalami kejadian kocak. Kisah cinta pertama yang bikin nostalgia!",
   tanggal: "16 desember 2026",
