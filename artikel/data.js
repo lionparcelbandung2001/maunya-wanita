@@ -1,5 +1,12 @@
 const artikelData = [
 {
+  judul: "Cinta Masa SMA: musuh sebangku jadi pacarku",
+  deskripsi: "Cerita cinta masa SMA yang lucu dan seru tentang dua remaja yang saling menyukai, tetapi selalu salah tingkah, salah paham, dan mengalami kejadian kocak. Kisah cinta pertama yang bikin nostalgia!",
+  tanggal: "16 desember 2026",
+  gambar: "images/musuh-sebangku-jadi-gebetan.jpeg",
+  link: "musuh-sebangku-jadi-gebetan.html"
+},
+  {
   judul: "Cinta Masa SMA: Kisah Cinta Pertama yang Lucu, Kocak, dan Bikin Nostalgia",
   deskripsi: "Cerita cinta masa SMA yang lucu dan seru tentang dua remaja yang saling menyukai, tetapi selalu salah tingkah, salah paham, dan mengalami kejadian kocak. Kisah cinta pertama yang bikin nostalgia!",
   tanggal: "16 desember 2026",
