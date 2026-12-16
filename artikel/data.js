@@ -1,5 +1,12 @@
 const artikelData = [
 {
+    judul: "the melody of love sub indo| CewekPedia",
+    deskripsi: "drama china melody of love sub indo,sinopsis dan link nonton",
+    tanggal: "17 desember 2026",
+    gambar: "images/the-melody-of-love-sub-indo.jpeg",
+    link: "the-melody-of-love-sub-indo.html"
+  },
+    {
     judul: "yunchu's vengeance sub indo| CewekPedia",
     deskripsi: "drama china yunchu's vengeance sub indo,sinopsis dan link nonton",
     tanggal: "17 desember 2026",
