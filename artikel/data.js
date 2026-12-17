@@ -1,5 +1,12 @@
 const artikelData = [
 {
+    judul: "tantara sub indo| CewekPedia",
+    deskripsi: "drama korea tantara sub indo,sinopsis dan link nonton",
+    tanggal: "18 desember 2026",
+    gambar: "images/tantara.jpeg",
+    link: "tantara-sub-indo.html"
+  },
+    {
     judul: "the melody of love sub indo| CewekPedia",
     deskripsi: "drama china melody of love sub indo,sinopsis dan link nonton",
     tanggal: "17 desember 2026",
