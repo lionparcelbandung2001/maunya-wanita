@@ -1,5 +1,12 @@
 const artikelData = [
 {
+    judul: "lowongan kerja bumn januari 2027| CewekPedia",
+    deskripsi: "kumpulan lowongan kerja bumn januari 2027",
+    tanggal: "18 desember 2026",
+    gambar: "images/lowongan-kerja-januari-2027-bumn.jpeg",
+    link: "lowongan-kerja-januari-2027-bumn.html"
+  },
+    {
     judul: "tantara sub indo| CewekPedia",
     deskripsi: "drama korea tantara sub indo,sinopsis dan link nonton",
     tanggal: "18 desember 2026",
