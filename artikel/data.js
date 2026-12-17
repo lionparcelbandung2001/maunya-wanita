@@ -17,7 +17,7 @@ const artikelData = [
     judul: "tantara sub indo| CewekPedia",
     deskripsi: "drama korea tantara sub indo,sinopsis dan link nonton",
     tanggal: "18 desember 2026",
-    gambar: "images/tantara.jpeg",
+    gambar: "images/tantara.jpg",
     link: "tantara-sub-indo.html"
   },
     {
