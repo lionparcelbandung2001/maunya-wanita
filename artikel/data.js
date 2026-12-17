@@ -1,5 +1,12 @@
 const artikelData = [
 {
+    judul: "bercerai atau bertahan?| CewekPedia",
+    deskripsi: "menghadapi pasangan yg berubah?bercerai atau bertahan?",
+    tanggal: "18 desember 2026",
+    gambar: "images/bercerai-atau-bertahan.jpeg",
+    link: "bercerai-atau-bertahan.html"
+  },
+    {
     judul: "lowongan kerja bumn januari 2027| CewekPedia",
     deskripsi: "kumpulan lowongan kerja bumn januari 2027",
     tanggal: "18 desember 2026",
