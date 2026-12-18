@@ -1,5 +1,12 @@
 const artikelData = [
 {
+    judul: "sacred jewel sub indo| CewekPedia",
+    deskripsi: "sacred jewel sub indo sinopsis,dan link nonton",
+    tanggal: "19 desember 2026",
+    gambar: "images/sacred-jawel-sub-indo.jpeg",
+    link: "sacred-jawel-sub-indo.html"
+  },
+    {
     judul: "signal 2 sub indo| CewekPedia",
     deskripsi: "signal 2 sub indo sinopsis,dan link nonton",
     tanggal: "19 desember 2026",
