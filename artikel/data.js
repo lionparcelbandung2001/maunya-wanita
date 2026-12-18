@@ -1,5 +1,12 @@
 const artikelData = [
 {
+    judul: "setelah pendaftaran cpns,harus ngapain aja?| CewekPedia",
+    deskripsi: "sudah mendaftar cpns?yuk cek tahapan setelah pendaftaran cpns",
+    tanggal: "18 desember 2026",
+    gambar: "images/setelah-pendaftaran-cpns-2026-ngapain-aja.jpeg",
+    link: "setelah-pendaftaran-cpns-2026-ngapain-aja.html"
+  },
+    {
     judul: "bercerai atau bertahan?| CewekPedia",
     deskripsi: "menghadapi pasangan yg berubah?bercerai atau bertahan?",
     tanggal: "18 desember 2026",
