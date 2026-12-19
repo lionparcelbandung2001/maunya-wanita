@@ -1,5 +1,19 @@
 const artikelData = [
 {
+    judul: "tools edit video| CewekPedia",
+    deskripsi: "kumpulan tools,aplikasi edit video gratis",
+    tanggal: "19 desember 2026",
+    gambar: "images/tools-edit-video.jpeg",
+    link: "tools-edit-video.html"
+  },
+    {
+    judul: "tools edit foto| CewekPedia",
+    deskripsi: "kumpulan daftar tools,aplikasi edit foto gratis",
+    tanggal: "19 desember 2026",
+    gambar: "images/tools-edit-foto.jpeg",
+    link: "tools-edit-foto.html"
+  },
+    {
     judul: "sacred jewel sub indo| CewekPedia",
     deskripsi: "sacred jewel sub indo sinopsis,dan link nonton",
     tanggal: "19 desember 2026",
