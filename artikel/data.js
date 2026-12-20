@@ -1,5 +1,19 @@
 const artikelData = [
 {
+    judul: "tools yang membantu menyusun skripsi| CewekPedia",
+    deskripsi: "kumpulan tools,aplikasi yang membantu penyusunan skripsi gratis",
+    tanggal: "21 desember 2026",
+    gambar: "images/tools-membantu-membuat-skripsi.jpeg",
+    link: "tools-membantu-membuat-skripsi.html"
+  },
+    {
+    judul: "tools membuat desain grafis | CewekPedia",
+    deskripsi: "kumpulan tools,aplikasi belajar desain grafis gratis",
+    tanggal: "21 desember 2026",
+    gambar: "images/tools-membuat-desain-grafis-terbaik-pemula-2026.jpeg",
+    link: "tools-membuat-desain-grafis-terbaik-pemula-2026.html"
+  },
+    {
     judul: "tools belajar coding bagi pemula| CewekPedia",
     deskripsi: "kumpulan tools,aplikasi belajar coding gratis",
     tanggal: "21 desember 2026",
