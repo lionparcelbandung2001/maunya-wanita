@@ -1,5 +1,12 @@
 const artikelData = [
 {
+    judul: "tools belajar coding bagi pemula| CewekPedia",
+    deskripsi: "kumpulan tools,aplikasi belajar coding gratis",
+    tanggal: "21 desember 2026",
+    gambar: "images/tools-belajar-coding-terbaik-pemula-2026.jpeg",
+    link: "tools-belajar-coding-terbaik-pemula-2026.html"
+  },
+    {
     judul: "tools membuat subtitle| CewekPedia",
     deskripsi: "kumpulan tools,aplikasi membuat subtitle gratis",
     tanggal: "20 desember 2026",
