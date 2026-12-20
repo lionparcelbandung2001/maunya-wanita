@@ -1,5 +1,12 @@
 const artikelData = [
 {
+    judul: "tools membuat animasi| CewekPedia",
+    deskripsi: "kumpulan tools,aplikasi membuat animasi gratis",
+    tanggal: "20 desember 2026",
+    gambar: "images/tools-membuat-animasi.jpeg",
+    link: "tools-membuat-animasi.html"
+  },
+    {
     judul: "tools edit video| CewekPedia",
     deskripsi: "kumpulan tools,aplikasi edit video gratis",
     tanggal: "19 desember 2026",
