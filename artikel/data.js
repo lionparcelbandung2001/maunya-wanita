@@ -1,5 +1,12 @@
 const artikelData = [
 {
+    judul: "tools membuat subtitle| CewekPedia",
+    deskripsi: "kumpulan tools,aplikasi membuat subtitle gratis",
+    tanggal: "20 desember 2026",
+    gambar: "images/tools-membuat-subtitle.jpeg",
+    link: "tools-membuat-subtitle.html"
+  },
+    {
     judul: "tools membuat cv lamaran kerja| CewekPedia",
     deskripsi: "kumpulan tools,aplikasi membuat cv lamaran kerja gratis",
     tanggal: "20 desember 2026",
