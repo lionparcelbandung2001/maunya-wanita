@@ -1,5 +1,12 @@
 const artikelData = [
 {
+    judul: "tools membuat cv lamaran kerja| CewekPedia",
+    deskripsi: "kumpulan tools,aplikasi membuat cv lamaran kerja gratis",
+    tanggal: "20 desember 2026",
+    gambar: "images/tools-membuat-cv-lamaran-kerja.jpeg",
+    link: "tools-membuat-cv-lamaran-kerja.html"
+  },
+    {
     judul: "tools membuat animasi| CewekPedia",
     deskripsi: "kumpulan tools,aplikasi membuat animasi gratis",
     tanggal: "20 desember 2026",
