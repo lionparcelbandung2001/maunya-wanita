@@ -1,5 +1,26 @@
 const artikelData = [
 {
+    judul: "film hollywood terbaik di tahun 2026| CewekPedia",
+    deskripsi: "kumpulan film barat hollywood terbaik di tahun 2026",
+    tanggal: "22 desember 2026",
+    gambar: "images/film-hollywood-terbaik-2026.jpeg",
+    link: "film-hollywood-terbaik-2026.html"
+  },
+    {
+    judul: "drama china yang tayang di januari 2027| CewekPedia",
+    deskripsi: "kumpulan drachin yang akan release dan tayang di januari 2027",
+    tanggal: "22 desember 2026",
+    gambar: "images/drama-china-januari-2027.jpeg",
+    link: "drama-china-januari-2027.html"
+  },
+    {
+    judul: "drama korea yang tayang di januari 2027| CewekPedia",
+    deskripsi: "kumpulan drama korea yang release dan tayang dj januari 2027",
+    tanggal: "22 desember 2026",
+    gambar: "images/drama-korea-januari-2027.jpeg",
+    link: "drama-korea-januari-2027.html"
+  },
+    {
     judul: "tools yang membantu menyusun skripsi| CewekPedia",
     deskripsi: "kumpulan tools,aplikasi yang membantu penyusunan skripsi gratis",
     tanggal: "21 desember 2026",
