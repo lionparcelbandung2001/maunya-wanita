@@ -1,5 +1,19 @@
 const artikelData = [
 {
+    judul: "chinese drama airing in january 2027 must be watch | CewekPedia",
+    deskripsi: "chinese drama in january 2027,must watching this",
+    tanggal: "December 23, 2026",
+    gambar: "/en/images/drama-china-airing-in-january-2027.jpeg",
+    link: "/en/c-drama/drama-china-airing-in-january-2027.html"
+  },
+    {
+    judul: "korean drama airing in january 2027 must be watch | CewekPedia",
+    deskripsi: "korean drama in january 2027,must watching this",
+    tanggal: "December 23, 2026",
+    gambar: "/en/images/drama-korea-airing-in-january-2027.jpeg",
+    link: "/en/k-drama/drama-korea-airing-in-january-2027.html"
+  },
+    {
     judul: "romantic ceo korean drama must be watch | CewekPedia",
     deskripsi: "korean drama about ceo,must watching this",
     tanggal: "December 14, 2026",
