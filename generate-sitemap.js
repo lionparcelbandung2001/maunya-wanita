@@ -1,12 +1,26 @@
+
 const fs = require("fs");
 const path = require("path");
 const { execFileSync } = require("child_process");
 
 const BASE_URL = "https://cewekpedia.com";
 const ROOT_DIR = __dirname;
-const OUTPUT_FILE = path.join(ROOT_DIR, "sitemap.xml");
 
-// Halaman utama dan halaman informasi yang boleh masuk sitemap.
+// ========================================
+// KONFIGURASI OUTPUT SITEMAP
+// ========================================
+
+const OUTPUT_FILES = {
+  id: path.join(ROOT_DIR, "sitemap.xml"),
+  en: path.join(ROOT_DIR, "sitemap-en.xml"),
+  ar: path.join(ROOT_DIR, "sitemap-ar.xml"),
+  index: path.join(ROOT_DIR, "sitemap-index.xml")
+};
+
+// ========================================
+// KONFIGURASI FOLDER
+// ========================================
+
 const ALLOWED_ROOT_PAGES = new Set([
   "index.html",
   "tentang.html",
@@ -15,16 +29,11 @@ const ALLOWED_ROOT_PAGES = new Set([
   "kontak.html"
 ]);
 
-// Hanya bagian artikel yang dipindai secara otomatis.
-// Skema CewekPedia:
-// - artikel/       -> Indonesia
-// - en/cdrama/ , en/kdrama/ , en/movies/ -> Inggris
-// - ar/artikel/    -> Arab
 const ARTICLE_DIR = "artikel";
 const EN_DIR = "en";
 const AR_DIR = "ar";
 
-// File artikel yang bukan halaman publik.
+// File yang tidak boleh masuk sitemap.
 const EXCLUDED_FILES = new Set([
   "template.html",
   "music-player.html",
@@ -33,18 +42,6 @@ const EXCLUDED_FILES = new Set([
   "katalog.html"
 ]);
 
-// Halaman formulir tidak dimasukkan.
-function isFormPage(fileName) {
-  return fileName.startsWith("kirim") &&
-         fileName.endsWith(".html");
-}
-
-// Halaman detail dinamis tidak dimasukkan sebagai URL kosong.
-function isDynamicDetailPage(fileName) {
-  return fileName.endsWith("-detail.html");
-}
-
-// Folder teknis dan aset yang tidak perlu dipindai.
 const EXCLUDED_DIRS = new Set([
   ".git",
   ".github",
@@ -53,7 +50,23 @@ const EXCLUDED_DIRS = new Set([
   "data"
 ]);
 
-// Mencari file HTML di folder artikel.
+// ========================================
+// VALIDASI HALAMAN
+// ========================================
+
+function isFormPage(fileName) {
+  return fileName.startsWith("kirim") &&
+         fileName.endsWith(".html");
+}
+
+function isDynamicDetailPage(fileName) {
+  return fileName.endsWith("-detail.html");
+}
+
+// ========================================
+// MEMINDAI FILE HTML
+// ========================================
+
 function findHtmlFiles(dir) {
   const results = [];
 
@@ -87,7 +100,10 @@ function findHtmlFiles(dir) {
   return results;
 }
 
-// Mengambil tanggal commit terakhir dari Git.
+// ========================================
+// LAST MODIFIED BERDASARKAN GIT
+// ========================================
+
 function getLastModified(filePath) {
   try {
     const relativePath = path
@@ -111,7 +127,10 @@ function getLastModified(filePath) {
   }
 }
 
-// Mengubah lokasi file menjadi URL website.
+// ========================================
+// FILE PATH MENJADI URL
+// ========================================
+
 function fileToUrl(filePath) {
   const relative = path
     .relative(ROOT_DIR, filePath)
@@ -134,9 +153,12 @@ function fileToUrl(filePath) {
   return `${BASE_URL}/${relative}`;
 }
 
-// Escape karakter khusus XML.
+// ========================================
+// ESCAPE XML
+// ========================================
+
 function escapeXml(value) {
-  return value
+  return String(value)
     .replace(/&/g, "&amp;")
     .replace(/"/g, "&quot;")
     .replace(/'/g, "&apos;")
@@ -144,12 +166,10 @@ function escapeXml(value) {
     .replace(/>/g, "&gt;");
 }
 
-// Mencari kunci artikel yang sama di 3 bahasa.
-// Contoh kunci yang sama:
-// - artikel/cdrama/xxx.html
-// - en/cdrama/xxx.html
-// - ar/artikel/cdrama/xxx.html
-// Kuncinya sama-sama: cdrama/xxx.html
+// ========================================
+// IDENTIFIKASI BAHASA
+// ========================================
+
 function getKeyAndLang(url) {
   let pathPart = url.replace(BASE_URL + "/", "");
   let lang = "id";
@@ -173,134 +193,282 @@ function getKeyAndLang(url) {
     return null;
   }
 
-  return { key: pathPart, lang };
+  return {
+    key: pathPart,
+    lang
+  };
 }
 
-// Mengambil halaman root yang diizinkan.
-const rootFiles = [];
+// ========================================
+// PENGUMPULAN ROOT INDONESIA
+// ========================================
 
-for (const fileName of ALLOWED_ROOT_PAGES) {
-  const filePath = path.join(ROOT_DIR, fileName);
+function collectRootFiles() {
+  const results = [];
 
-  if (fs.existsSync(filePath) && fs.statSync(filePath).isFile()) {
-    rootFiles.push(filePath);
+  for (const fileName of ALLOWED_ROOT_PAGES) {
+    const filePath = path.join(ROOT_DIR, fileName);
+
+    if (
+      fs.existsSync(filePath) &&
+      fs.statSync(filePath).isFile()
+    ) {
+      results.push(filePath);
+    }
   }
+
+  return results;
 }
 
-// Mengambil artikel secara otomatis.
-// Indonesia + Inggris + Arab.
-const articlePath = path.join(ROOT_DIR, ARTICLE_DIR);
-const articleFiles = findHtmlFiles(articlePath);
+// ========================================
+// FILTER DAN KUMPULKAN URL
+// ========================================
 
-const enPath = path.join(ROOT_DIR, EN_DIR);
-const enFiles = findHtmlFiles(enPath);
+function collectUrls(files) {
+  const urls = [];
 
-const arPath = path.join(ROOT_DIR, AR_DIR);
-const arFiles = findHtmlFiles(arPath);
+  for (const filePath of files) {
+    const fileName = path.basename(filePath).toLowerCase();
 
-// Gabungkan file yang boleh diproses.
-const candidateFiles = [
-  ...rootFiles,
-  ...articleFiles,
-  ...enFiles,
-  ...arFiles
-];
+    if (EXCLUDED_FILES.has(fileName)) continue;
+    if (isFormPage(fileName)) continue;
+    if (isDynamicDetailPage(fileName)) continue;
 
-const urls = [];
-
-for (const filePath of candidateFiles) {
-  const fileName = path.basename(filePath).toLowerCase();
-
-  if (EXCLUDED_FILES.has(fileName)) {
-    continue;
+    urls.push({
+      url: fileToUrl(filePath),
+      lastModified: getLastModified(filePath)
+    });
   }
 
-  if (isFormPage(fileName)) {
-    continue;
-  }
-
-  if (isDynamicDetailPage(fileName)) {
-    continue;
-  }
-
-  const url = fileToUrl(filePath);
-  const lastModified = getLastModified(filePath);
-
-  urls.push({
-    url,
-    lastModified
-  });
+  return Array.from(
+    new Map(urls.map(item => [item.url, item])).values()
+  ).sort((a, b) => a.url.localeCompare(b.url));
 }
 
-// Hilangkan URL duplikat dan urutkan.
-const uniqueUrls = Array.from(
-  new Map(urls.map(item => [item.url, item])).values()
-).sort((a, b) => a.url.localeCompare(b.url));
+// ========================================
+// PENGUMPULAN URL PER BAHASA
+// ========================================
 
-const urlSet = new Set(uniqueUrls.map(item => item.url));
+function collectAllLanguages() {
+  const idFiles = [
+    ...collectRootFiles(),
+    ...findHtmlFiles(path.join(ROOT_DIR, ARTICLE_DIR))
+  ];
 
-// Membuat XML sitemap.
-let sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n';
-sitemap += '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n';
+  const enFiles = findHtmlFiles(
+    path.join(ROOT_DIR, EN_DIR)
+  );
 
-for (const item of uniqueUrls) {
-  sitemap += "  <url>\n";
-  sitemap += `    <loc>${escapeXml(item.url)}</loc>\n`;
+  const arFiles = findHtmlFiles(
+    path.join(ROOT_DIR, AR_DIR)
+  );
 
-  // Hreflang hanya kalau versi bahasa lain beneran ada.
+  return {
+    id: collectUrls(idFiles),
+    en: collectUrls(enFiles),
+    ar: collectUrls(arFiles)
+  };
+}
+
+// ========================================
+// MEMBUAT HREFLANG
+// ========================================
+
+function getLanguageAlternates(item, allUrlSet) {
   const info = getKeyAndLang(item.url);
 
-  if (info) {
-    const candidates = [
-      { url: `${BASE_URL}/artikel/${info.key}`, lang: "id" },
-      { url: `${BASE_URL}/en/${info.key}`, lang: "en" },
-      { url: `${BASE_URL}/ar/artikel/${info.key}`, lang: "ar" },
-      { url: `${BASE_URL}/en/artikel/${info.key}`, lang: "en" },
-      { url: `${BASE_URL}/ar/${info.key}`, lang: "ar" }
-    ];
+  if (!info) return [];
 
-    const allLangs = [{ url: item.url, lang: info.lang }];
-    const seenLang = new Set([info.lang]);
+  const candidates = [
+    { url: `${BASE_URL}/artikel/${info.key}`, lang: "id" },
+    { url: `${BASE_URL}/en/${info.key}`, lang: "en" },
+    { url: `${BASE_URL}/ar/artikel/${info.key}`, lang: "ar" },
+    { url: `${BASE_URL}/en/artikel/${info.key}`, lang: "en" },
+    { url: `${BASE_URL}/ar/${info.key}`, lang: "ar" }
+  ];
 
-    for (const c of candidates) {
-      if (c.url === item.url) {
-        continue;
-      }
-      if (!urlSet.has(c.url)) {
-        continue;
-      }
-      if (seenLang.has(c.lang)) {
-        continue;
-      }
-      seenLang.add(c.lang);
-      allLangs.push(c);
-    }
+  const allLangs = [
+    { url: item.url, lang: info.lang }
+  ];
 
-    for (const alt of allLangs) {
-      sitemap += `    <xhtml:link rel="alternate" hreflang="${alt.lang}" href="${escapeXml(alt.url)}" />\n`;
-    }
+  const seenLang = new Set([info.lang]);
 
-    const idVersion = allLangs.find(a => a.lang === "id");
-    if (idVersion) {
-      sitemap += `    <xhtml:link rel="alternate" hreflang="x-default" href="${escapeXml(idVersion.url)}" />\n`;
-    }
+  for (const candidate of candidates) {
+    if (candidate.url === item.url) continue;
+    if (!allUrlSet.has(candidate.url)) continue;
+    if (seenLang.has(candidate.lang)) continue;
+
+    seenLang.add(candidate.lang);
+    allLangs.push(candidate);
   }
 
-  if (item.lastModified) {
-    sitemap += `    <lastmod>${escapeXml(item.lastModified)}</lastmod>\n`;
+  const idVersion = allLangs.find(
+    item => item.lang === "id"
+  );
+
+  if (idVersion) {
+    allLangs.push({
+      url: idVersion.url,
+      lang: "x-default"
+    });
   }
 
-  sitemap += "  </url>\n";
+  return allLangs;
 }
 
-sitemap += "</urlset>\n";
+// ========================================
+// MEMBUAT XML URLSET
+// ========================================
 
-// Simpan sitemap.xml.
-fs.writeFileSync(OUTPUT_FILE, sitemap, "utf8");
+function generateUrlset(items, allUrlSet) {
+  let xml = '<?xml version="1.0" encoding="UTF-8"?>\n';
 
-console.log("=================================");
-console.log("Sitemap CewekPedia berhasil dibuat.");
-console.log(`Jumlah URL: ${uniqueUrls.length}`);
-console.log("File: sitemap.xml");
-console.log("Domain: " + BASE_URL);
-console.log("=================================");
+  xml += '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n';
+
+  for (const item of items) {
+    xml += "  <url>\n";
+    xml += `    <loc>${escapeXml(item.url)}</loc>\n`;
+
+    const alternates = getLanguageAlternates(
+      item,
+      allUrlSet
+    );
+
+    for (const alt of alternates) {
+      xml += `    <xhtml:link rel="alternate" hreflang="${alt.lang}" href="${escapeXml(alt.url)}" />\n`;
+    }
+
+    if (item.lastModified) {
+      xml += `    <lastmod>${escapeXml(item.lastModified)}</lastmod>\n`;
+    }
+
+    xml += "  </url>\n";
+  }
+
+  xml += "</urlset>\n";
+
+  return xml;
+}
+
+// ========================================
+// MEMBUAT SITEMAP INDUK
+// ========================================
+
+function generateSitemapIndex() {
+  let xml = '<?xml version="1.0" encoding="UTF-8"?>\n';
+
+  xml += '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n';
+
+  const sitemapFiles = [
+    "sitemap.xml",
+    "sitemap-en.xml",
+    "sitemap-ar.xml"
+  ];
+
+  for (const fileName of sitemapFiles) {
+    xml += "  <sitemap>\n";
+    xml += `    <loc>${BASE_URL}/${fileName}</loc>\n`;
+    xml += "  </sitemap>\n";
+  }
+
+  xml += "</sitemapindex>\n";
+
+  return xml;
+}
+
+// ========================================
+// JALANKAN GENERATOR
+// ========================================
+
+function main() {
+  console.log("Memulai pembuatan sitemap CewekPedia...");
+
+  const languages = collectAllLanguages();
+
+  // Pengamanan agar sitemap lama tidak tertimpa
+  // jika folder atau hasil Indonesia tidak tersedia.
+  if (!fs.existsSync(path.join(ROOT_DIR, ARTICLE_DIR))) {
+    throw new Error(
+      "Folder artikel/ tidak ditemukan. Sitemap tidak dibuat."
+    );
+  }
+
+  if (languages.id.length === 0) {
+    throw new Error(
+      "URL Indonesia kosong. Sitemap lama tidak ditimpa."
+    );
+  }
+
+  const allItems = [
+    ...languages.id,
+    ...languages.en,
+    ...languages.ar
+  ];
+
+  const allUrlSet = new Set(
+    allItems.map(item => item.url)
+  );
+
+  const sitemapResults = [
+    {
+      file: OUTPUT_FILES.id,
+      content: generateUrlset(languages.id, allUrlSet),
+      count: languages.id.length,
+      language: "Indonesia"
+    },
+    {
+      file: OUTPUT_FILES.en,
+      content: generateUrlset(languages.en, allUrlSet),
+      count: languages.en.length,
+      language: "English"
+    },
+    {
+      file: OUTPUT_FILES.ar,
+      content: generateUrlset(languages.ar, allUrlSet),
+      count: languages.ar.length,
+      language: "Arabic"
+    },
+    {
+      file: OUTPUT_FILES.index,
+      content: generateSitemapIndex(),
+      count: 3,
+      language: "Sitemap Index"
+    }
+  ];
+
+  // Semua hasil dibuat di memori dahulu.
+  // Baru disimpan setelah seluruh proses berhasil.
+  for (const result of sitemapResults) {
+    fs.writeFileSync(
+      result.file,
+      result.content,
+      "utf8"
+    );
+  }
+
+  console.log("=================================");
+  console.log("SITEMAP CEWEKPEDIA BERHASIL DIBUAT");
+  console.log("=================================");
+
+  for (const result of sitemapResults) {
+    console.log(
+      `${result.language}: ${result.count} URL/item`
+    );
+
+    console.log(
+      `File: ${path.basename(result.file)}`
+    );
+  }
+
+  console.log("=================================");
+  console.log("Domain: " + BASE_URL);
+  console.log("=================================");
+}
+
+try {
+  main();
+} catch (error) {
+  console.error("GAGAL MEMBUAT SITEMAP:");
+  console.error(error.message);
+  process.exit(1);
+}
