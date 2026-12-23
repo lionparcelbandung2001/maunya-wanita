@@ -1,5 +1,12 @@
 var artikelData = [
 {
+    judul: " مسلسلات صينية يناير 2027 | القائمة الكاملة + مواعيد العرض والقصة وأين تشاهدينها | CewekPedia",
+    deskripsi: " مسلسلات صينية يناير 2027 | القائمة الكاملة + مواعيد العرض والقصة وأين تشاهدينها | CewekPedia  ",
+    tanggal: "23 ديسمبر 2026",
+    link: "/ar/artikel/chinese-drama-january-2027.html",
+    gambar: "/ar/artikel/images/chinese-drama-january-2027.jpeg"
+  },
+    {
     judul: "مسلسلات كورية يناير 2027 | قائمة كاملة + مواعيد العرض وأين تشاهدينها | CewekPedia",
     deskripsi: "مسلسلات كورية يناير 2027 | قائمة كاملة + مواعيد العرض وأين تشاهدينها | CewekPedia  ",
     tanggal: "23 ديسمبر 2026",
