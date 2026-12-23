@@ -1,5 +1,12 @@
 var artikelData = [
 {
+    judul: "مسلسلات كورية يناير 2027 | قائمة كاملة + مواعيد العرض وأين تشاهدينها | CewekPedia",
+    deskripsi: "مسلسلات كورية يناير 2027 | قائمة كاملة + مواعيد العرض وأين تشاهدينها | CewekPedia  ",
+    tanggal: "23 ديسمبر 2026",
+    link: "/ar/artikel/korean-drama-january-2027.html",
+    gambar: "/ar/artikel/images/korean-drama-january-2027.jpeg"
+  },
+    {
     judul: "مطاردة اليشم 2026 مترجم عربي: القصة، الأبطال، النهاية، الأغاني ورابط المشاهدة الرسمي | CewekPedia",
     deskripsi: "مطاردة اليشم 2026 مترجم عربي: القصة، الأبطال، النهاية، الأغاني ورابط المشاهدة الرسمي ",
     tanggal: "08 ديسمبر 2026",
