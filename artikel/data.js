@@ -1,5 +1,19 @@
 const artikelData = [
 {
+    judul: "ide outfit terbaik untuk mahasiswa baru yang pake hijab| CewekPedia",
+    deskripsi: "hii girls,kamu mahasiswa baru yg berhijab,biar makin stylist,yuk cek ide outfit ini",
+    tanggal: "24 desember 2026",
+    gambar: "images/outfit-untuk-mahasiswi-berhijab.jpeg",
+    link: "outfit-untuk-mahasiswi-berhijab.html"
+  },
+    {
+    judul: "tools untuk membantu mahasiswa teknik| CewekPedia",
+    deskripsi: "kamu mahasiswi teknik?yuk cek tools apa aja yg dapat membantu ngerjain tugas kuliah",
+    tanggal: "24 desember 2026",
+    gambar: "images/tools-untuk-mahasiswa-teknik.jpeg",
+    link: "tools-untuk-mahasiswa-teknik.html"
+  },
+    {
     judul: "drama korea reinkarnasi terbaik| CewekPedia",
     deskripsi: "kumpulan drama korea reinkarnasi terbaik",
     tanggal: "24 desember 2026",
