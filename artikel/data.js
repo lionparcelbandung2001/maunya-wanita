@@ -1,5 +1,19 @@
 const artikelData = [
 {
+    judul: "drama korea reinkarnasi terbaik| CewekPedia",
+    deskripsi: "kumpulan drama korea reinkarnasi terbaik",
+    tanggal: "23 desember 2026",
+    gambar: "images/drama-korea-reinkarnasi-terbaik.jpeg",
+    link: "drama-korea-reinkarnasi-terbaik.html"
+  },
+    {
+    judul: "drama china reinkarnasi terbaik | CewekPedia",
+    deskripsi: "kumpulan drama china tema reinkarsi terbaik",
+    tanggal: "23 desember 2026",
+    gambar: "imagesdrama-china-reinkarnasi-terbaik.jpeg",
+    link: "drama-china-reinkarnasi-terbaik.html"
+  },
+    {
     judul: "film hollywood terbaik di tahun 2026| CewekPedia",
     deskripsi: "kumpulan film barat hollywood terbaik di tahun 2026",
     tanggal: "22 desember 2026",
