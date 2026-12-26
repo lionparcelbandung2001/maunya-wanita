@@ -1,5 +1,19 @@
 const artikelData = [
 {
+    judul: "best chinese drama in 2026 must be watch | CewekPedia",
+    deskripsi: "best chinese drama in 2026,must watching this",
+    tanggal: "December 26, 2026",
+    gambar: "/en/images/best-chinese-drama-2026.jpeg",
+    link: "/en/chinese-drama/best-chinese-drama-2026.html"
+  },
+    {
+    judul: "best korean drama  in 2026 must be watch | CewekPedia",
+    deskripsi: "best korean drama in 2026,must watching this",
+    tanggal: "December 26, 2026",
+    gambar: "/en/images/best-korean-drama-2026.jpeg",
+    link: "/en/korean-drama/best-korean-drama-2026.html"
+  },
+    {
     judul: "korean drama upcoming in january 2027 must be watch | CewekPedia",
     deskripsi: "korean drama upcoming january 2027,must watching this",
     tanggal: "December 26, 2026",
