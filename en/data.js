@@ -1,5 +1,19 @@
 const artikelData = [
 {
+    judul: "korean drama upcoming in january 2027 must be watch | CewekPedia",
+    deskripsi: "korean drama upcoming january 2027,must watching this",
+    tanggal: "December 26, 2026",
+    gambar: "/en/images/upcoming-korean-drama-january-2027.jpeg",
+    link: "/en/korean-drama/upcoming-korean-drama-january-2027.html"
+  },
+    {
+    judul: "chinese drama upcoming in january 2027 must be watch | CewekPedia",
+    deskripsi: "chinese drama upcoming in january 2027,must watching this",
+    tanggal: "December 26, 2026",
+    gambar: "/en/images/upcoming-chinese-dramas-january-2027.jpeg",
+    link: "/en/chinese-drama/upcoming-chinese-dramas-january-2027.html"
+  },
+    {
     judul: "chinese drama airing in january 2027 must be watch | CewekPedia",
     deskripsi: "chinese drama in january 2027,must watching this",
     tanggal: "December 23, 2026",
