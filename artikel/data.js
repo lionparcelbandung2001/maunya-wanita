@@ -1,5 +1,12 @@
 const artikelData = [
 {
+    judul: "kumpulan film yang tayang di januari 2027 | CewekPedia",
+    deskripsi: "kumpulan film terbaik yang release dan tayang di januari 2027",
+    tanggal: "27 desember 2026",
+    gambar: "images/film-januari-2027.jpeg",
+    link: "film-januari-2027.html"
+  },
+    {
     judul: "drama china yang tayang di 2026| CewekPedia",
     deskripsi: "kumpulan drama china terbaik yang release dan tayang di 2026",
     tanggal: "27 desember 2026",
