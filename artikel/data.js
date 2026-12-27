@@ -1,5 +1,12 @@
 const artikelData = [
 {
+    judul: "drama korea yang tayang di 2026| CewekPedia",
+    deskripsi: "kumpulan drama korea terbaik yang release dan tayang di 2026",
+    tanggal: "27 desember 2026",
+    gambar: "images/drama-korea-terbaik-2026.jpeg",
+    link: "drama-korea-2026.html"
+  },
+    {
     judul: "ide outfit terbaik untuk mahasiswa baru yang pake hijab| CewekPedia",
     deskripsi: "hii girls,kamu mahasiswa baru yg berhijab,biar makin stylist,yuk cek ide outfit ini",
     tanggal: "24 desember 2026",
