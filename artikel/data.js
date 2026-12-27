@@ -1,5 +1,12 @@
 const artikelData = [
 {
+    judul: "drama china yang tayang di 2026| CewekPedia",
+    deskripsi: "kumpulan drama china terbaik yang release dan tayang di 2026",
+    tanggal: "27 desember 2026",
+    gambar: "images/drama-china-terbaik-2026.jpeg",
+    link: "drama-china-2026.html"
+  },
+    {
     judul: "drama korea yang tayang di 2026| CewekPedia",
     deskripsi: "kumpulan drama korea terbaik yang release dan tayang di 2026",
     tanggal: "27 desember 2026",
