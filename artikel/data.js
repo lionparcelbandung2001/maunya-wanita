@@ -1,5 +1,12 @@
 const artikelData = [
 {
+    judul: "ide outfit terbaik untuk malam tahun baru| CewekPedia",
+    deskripsi: "hii girls,kamu mau rayain tahun baruan?,biar makin stylist,yuk cek ide outfit ini",
+    tanggal: "27 desember 2026",
+    gambar: "images/outfit-tahun-baru.jpeg",
+    link: "outfit-tahun-baru.html"
+  },
+    {
     judul: "kumpulan film yang tayang di januari 2027 | CewekPedia",
     deskripsi: "kumpulan film terbaik yang release dan tayang di januari 2027",
     tanggal: "27 desember 2026",
