@@ -1,5 +1,33 @@
 const artikelData = [
 {
+    judul: "river of no return sub indo| CewekPedia",
+    deskripsi: "river of no return sub indo sinopsis,dan link nonton",
+    tanggal: "28 desember 2026",
+    gambar: "images/river-of-no-return-sub-indo.jpeg",
+    link: "river-of-no-return-sub-indo.html"
+},
+    {
+    judul: "liaozhai sub indo| CewekPedia",
+    deskripsi: "liaozhai sub indo sinopsis,dan link nonton",
+    tanggal: "28 desember 2026",
+    gambar: "images/liaozhai-sub-indo.jpeg",
+    link: "liaozhai-sub-indo.html"
+},
+    {
+    judul: "on your ground sub indo| CewekPedia",
+    deskripsi: "on your ground sub indo sinopsis,dan link nonton",
+    tanggal: "28 desember 2026",
+    gambar: "images/on-your-ground-sub-indo.jpeg",
+    link: "on-your-ground-sub-indo.html"
+},
+    {
+    judul: "duty after school sub indo| CewekPedia",
+    deskripsi: "duty after school sub indo sinopsis,dan link nonton",
+    tanggal: "28 desember 2026",
+    gambar: "images/duty-after-school-sub-indo.jpeg",
+    link: "duty-after-school-sub-indo.html"
+},
+    {
     judul: "ide outfit terbaik untuk malam tahun baru| CewekPedia",
     deskripsi: "hii girls,kamu mau rayain tahun baruan?,biar makin stylist,yuk cek ide outfit ini",
     tanggal: "27 desember 2026",
