@@ -1,5 +1,19 @@
 const artikelData = [
 {
+    judul: "drama china wuxia terbaik | CewekPedia",
+    deskripsi: "kumpulan drama china tema wuxia terbaik",
+    tanggal: "29 desember 2026",
+    gambar: "images/drama-china-wuxia-terbaik-sepanjang-masa.jpeg",
+    link: "drama-china-wuxia-terbaik-sepanjang-masa.html"
+  },
+    {
+    judul: "drama china transmigrasi ke zaman kuno terbaik | CewekPedia",
+    deskripsi: "kumpulan drama china tema transmigrasi ke zaman kuno terbaik",
+    tanggal: "29 desember 2026",
+    gambar: "images/drama-china-transmigrasi-terbaik-sepanjang-masa.jpeg",
+    link: "drama-china-transmigrasi-terbaik-sepanjang-masa.html"
+  },
+    {
     judul: "river of no return sub indo| CewekPedia",
     deskripsi: "river of no return sub indo sinopsis,dan link nonton",
     tanggal: "28 desember 2026",
@@ -80,7 +94,7 @@ const artikelData = [
     judul: "drama china reinkarnasi terbaik | CewekPedia",
     deskripsi: "kumpulan drama china tema reinkarsi terbaik",
     tanggal: "24 desember 2026",
-    gambar: "imagesdrama-china-reinkarnasi-terbaik.jpeg",
+    gambar: "images/drama-china-reinkarnasi-terbaik.jpeg",
     link: "drama-china-reinkarnasi-terbaik.html"
   },
     {
