@@ -1,5 +1,12 @@
 const artikelData = [
 {
+    judul: "drama china xianxia terbaik | CewekPedia",
+    deskripsi: "kumpulan drama china tema xianxia terbaik",
+    tanggal: "30 desember 2026",
+    gambar: "images/drama-china-xianxia-terbaik-sepanjang-masa.jpeg",
+    link: "drama-china-xianxia-terbaik-sepanjang-masa.html"
+  },
+    {
     judul: "drama china wuxia terbaik | CewekPedia",
     deskripsi: "kumpulan drama china tema wuxia terbaik",
     tanggal: "29 desember 2026",
