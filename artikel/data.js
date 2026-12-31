@@ -1,5 +1,19 @@
 const artikelData = [
 {
+    judul: "kesehatan wanita,seputar kanker serviks | CewekPedia",
+    deskripsi: "info seputar mencegah kanker serviks,vaksin hpv dan pap smear",
+    tanggal: "31 desember 2026",
+    gambar: "images/pencegahan-kanker-serviks-vaksin-hpv-pap-smear.jpeg",
+    link: "kanker-serviks-vaksin-hpv-pap-smear-cara-mencegah.html"
+  },
+    {
+    judul: "info kesehatan wanita ,kaitan diet ketat dan anemia | CewekPedia",
+    deskripsi: "info seputar diet ketat,craving sebelum haid dan anemia",
+    tanggal: "31 desember 2026",
+    gambar: "images/diet-ketat-craving-sebelum-haid-anemia-wanita.jpeg",
+    link: "diet-ketat-craving-sebelum-haid-anemia-wanita.html"
+  },
+    {
     judul: "drama china xianxia terbaik | CewekPedia",
     deskripsi: "kumpulan drama china tema xianxia terbaik",
     tanggal: "30 desember 2026",
