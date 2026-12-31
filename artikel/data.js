@@ -1,5 +1,12 @@
 const artikelData = [
 {
+    judul: "pendaftaran anggota kpu: syarat,formasi dan info lainnya | CewekPedia",
+    deskripsi: "info seputar pendaftaran anggota kpu 2027",
+    tanggal: "01 januari 2026",
+    gambar: "images/pendaftaran-anggota-kpu-2027.jpeg",
+    link: "pendaftaran-anggota-kpu-2027.html"
+  },
+    {
     judul: "kesehatan wanita,seputar kanker serviks | CewekPedia",
     deskripsi: "info seputar mencegah kanker serviks,vaksin hpv dan pap smear",
     tanggal: "31 desember 2026",
