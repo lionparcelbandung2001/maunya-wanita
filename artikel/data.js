@@ -1,5 +1,12 @@
 const artikelData = [
 {
+    judul: "info lowongan kerja,seleksi cpns dan bumn di januari 2027 | CewekPedia",
+    deskripsi: "info seputar lowongan kerja,cpns dan bumn di januari 2027",
+    tanggal: "01 januari 2026",
+    gambar: "images/kumpulan-lowongan-seleksi-januari-2027.jpeg",
+    link: "kumpulan-lowongan-seleksi-januari-2027.html"
+  },
+    {
     judul: "pendaftaran anggota kpu: syarat,formasi dan info lainnya | CewekPedia",
     deskripsi: "info seputar pendaftaran anggota kpu 2027",
     tanggal: "01 januari 2026",
