@@ -1,5 +1,26 @@
 const artikelData = [
 {
+    judul: "almost lover zhao lusi,cast and synopsis must be watch | CewekPedia",
+    deskripsi: "best chinese drama zhao lusi,almost lover,must watching this",
+    tanggal: "january 02, 2027",
+    gambar: "/en/images/almost-lover-zhao-lusi.jpeg",
+    link: "/en/c-drama/almost-lover-zhao-lusi-cast-release-date.html"
+  },
+    {
+    judul: "potraits of delusion cast dan synopsis, must be watch | CewekPedia",
+    deskripsi: "potraits of delusion,must watching this",
+    tanggal: "january 02, 2027",
+    gambar: "/en/images/portraits-of-delusion-cast-synopsis.jpeg",
+    link: "/en/k-drama/portraits-of-delusion-cast-synopsis.html"
+  },
+    {
+    judul: "most popular chinese drama in 2026 must be watch | CewekPedia",
+    deskripsi: "best chinese drama in 2026,must watching this",
+    tanggal: "january 02, 2027",
+    gambar: "/en/images/most-popular-chinese-drama-2026.jpeg",
+    link: "/en/cdrama/most-popular-chinese-drama-2026.html"
+  },
+    {
     judul: "best chinese drama in 2026 must be watch | CewekPedia",
     deskripsi: "best chinese drama in 2026,must watching this",
     tanggal: "December 26, 2026",
